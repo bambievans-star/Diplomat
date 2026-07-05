@@ -1,0 +1,1007 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1, viewport-fit=cover">
+<title>Carnet de Conversation — 31 jours</title>
+
+<!-- Home Screen app support (iOS) -->
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Carnet">
+<meta name="theme-color" content="#DDD9C3">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" href="data:image/png;base64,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">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Work+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#2B2620;
+    --paper:#DDD9C3;
+    --paper-2:#D3CEB4;
+    --card:#F5F0E1;
+    --wine:#7C2A34;
+    --wine-dark:#5C1E27;
+    --wine-ink:#F5EADC;
+    --olive:#5B6B4C;
+    --shutter:#3E5C6B;
+    --muted:#8A8368;
+    --line:#C9C3A9;
+    --radius:14px;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--paper);
+    background-image:
+      radial-gradient(circle at 1px 1px, rgba(43,38,32,0.05) 1px, transparent 0);
+    background-size:14px 14px;
+    color:var(--ink);
+    font-family:'Work Sans',sans-serif;
+    -webkit-font-smoothing:antialiased;
+    min-height:100vh;
+  }
+  ::selection{ background: var(--wine); color: var(--wine-ink); }
+
+  /* ---------- header ---------- */
+  header{
+    position:sticky; top:0; z-index:30;
+    background:var(--paper);
+    border-bottom:1px solid var(--line);
+    padding:calc(14px + env(safe-area-inset-top)) 16px 10px;
+  }
+  .brand{
+    display:flex; align-items:baseline; justify-content:space-between; gap:10px;
+  }
+  .brand h1{
+    font-family:'Fraunces',serif; font-weight:600; font-size:1.35rem; margin:0;
+    letter-spacing:-0.01em;
+  }
+  .brand .sub{
+    font-family:'IBM Plex Mono',monospace; font-size:0.68rem; color:var(--muted);
+    text-transform:uppercase; letter-spacing:0.08em; margin-top:2px;
+  }
+  .legend-btn{
+    flex:none; width:30px; height:30px; border-radius:50%;
+    border:1px solid var(--line); background:var(--card); color:var(--wine);
+    font-family:'Fraunces',serif; font-weight:600; font-size:0.95rem;
+    cursor:pointer; display:flex; align-items:center; justify-content:center;
+  }
+  .legend-btn:active{ transform:scale(0.94); }
+
+  .navbar{
+    margin-top:12px; display:flex; align-items:center; gap:8px;
+  }
+  .navpill{
+    font-family:'IBM Plex Mono',monospace; font-size:0.78rem;
+    background:var(--card); border:1px solid var(--line); border-radius:999px;
+    padding:7px 14px; cursor:pointer; color:var(--ink); white-space:nowrap;
+    display:flex; align-items:center; gap:6px;
+  }
+  .navpill b{ color:var(--wine); font-weight:600; }
+  .arrowbtn{
+    flex:none; width:34px; height:34px; border-radius:50%;
+    border:1px solid var(--line); background:var(--card);
+    font-size:1rem; color:var(--ink); cursor:pointer;
+    display:flex; align-items:center; justify-content:center;
+  }
+  .arrowbtn:disabled{ opacity:0.3; }
+  .navbar .navpill{ flex:1; justify-content:center; }
+
+  /* ---------- nav drawer ---------- */
+  .drawer-backdrop{
+    position:fixed; inset:0; background:rgba(43,38,32,0.45);
+    z-index:40; display:none;
+  }
+  .drawer-backdrop.open{ display:block; }
+  .drawer{
+    position:fixed; left:0; right:0; bottom:0; z-index:41;
+    background:var(--paper); border-top-left-radius:20px; border-top-right-radius:20px;
+    max-height:78vh; overflow-y:auto; padding:18px 16px calc(28px + env(safe-area-inset-bottom));
+    transform:translateY(100%); transition:transform 0.28s ease;
+    box-shadow:0 -8px 30px rgba(0,0,0,0.25);
+  }
+  .drawer.open{ transform:translateY(0); }
+  .drawer-handle{ width:40px; height:4px; background:var(--line); border-radius:2px; margin:0 auto 14px; }
+  .week-block{ margin-bottom:18px; }
+  .week-block h3{
+    font-family:'Fraunces',serif; font-size:0.95rem; font-weight:600; margin:0 0 3px;
+    color:var(--wine);
+  }
+  .week-block .wgoal{
+    font-size:0.78rem; color:var(--muted); font-style:italic; margin-bottom:8px;
+  }
+  .daygrid{ display:flex; flex-wrap:wrap; gap:8px; }
+  .daybtn{
+    width:40px; height:40px; border-radius:10px; border:1px solid var(--line);
+    background:var(--card); font-family:'IBM Plex Mono',monospace; font-size:0.85rem;
+    display:flex; align-items:center; justify-content:center; cursor:pointer; color:var(--ink);
+  }
+  .daybtn.active{ background:var(--wine); color:var(--wine-ink); border-color:var(--wine); }
+
+  /* ---------- main content ---------- */
+  main{ max-width:640px; margin:0 auto; padding:18px 16px calc(90px + env(safe-area-inset-bottom)); }
+  .day-head{ margin-bottom:16px; }
+  .day-eyebrow{
+    font-family:'IBM Plex Mono',monospace; font-size:0.7rem; color:var(--muted);
+    text-transform:uppercase; letter-spacing:0.09em; margin-bottom:4px;
+  }
+  .day-title{
+    font-family:'Fraunces',serif; font-weight:600; font-size:1.55rem; line-height:1.15;
+    margin:0;
+  }
+  .week-goal{
+    font-family:'Fraunces',serif; font-style:italic; font-weight:400; font-size:0.92rem;
+    color:var(--wine); margin-top:8px;
+  }
+
+  section.block{
+    background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+    padding:16px 16px 14px; margin-bottom:14px;
+    position:relative;
+  }
+  section.block h4{
+    font-family:'IBM Plex Mono',monospace; font-size:0.72rem; text-transform:uppercase;
+    letter-spacing:0.07em; color:var(--olive); margin:0 0 10px; font-weight:500;
+  }
+  .line-item{ margin-bottom:12px; }
+  .line-item:last-child{ margin-bottom:0; }
+  .line-label{
+    font-family:'IBM Plex Mono',monospace; font-size:0.68rem; color:var(--shutter);
+    text-transform:uppercase; letter-spacing:0.05em; margin-bottom:2px;
+  }
+  .fr-line{
+    font-family:'Fraunces',serif; font-size:1.12rem; line-height:1.5; font-weight:500;
+  }
+  .dialogue-item .fr-line::before{
+    content:"— "; color:var(--muted); font-weight:400;
+  }
+  .dialogue-item.has-label .fr-line::before{ content:none; }
+  .en-line{
+    font-family:'Work Sans',sans-serif; font-size:0.88rem; color:var(--muted);
+    font-style:italic; margin-top:2px; line-height:1.4;
+  }
+  .note-block{
+    background:transparent; border:none; border-left:3px solid var(--shutter);
+    border-radius:0; padding:8px 0 8px 14px; margin-bottom:14px;
+  }
+  .note-block p{ margin:0; font-size:0.9rem; font-style:italic; color:var(--ink); line-height:1.5; }
+
+  .hw{
+    border-bottom:2px dotted var(--wine); cursor:pointer; padding-bottom:1px;
+    transition:background 0.15s ease; border-radius:3px; user-select:text;
+  }
+  .hw.pos-v{ border-bottom-color:var(--wine); }
+  .hw.pos-adj{ border-bottom-color:var(--olive); }
+  .hw.pos-n{ border-bottom-color:var(--shutter); }
+  .hw:hover, .hw:focus, .hw.tt-active{
+    background:rgba(124,42,52,0.10); outline:none;
+  }
+  .hw.pos-adj:hover, .hw.pos-adj:focus, .hw.pos-adj.tt-active{ background:rgba(91,107,76,0.14); }
+  .hw.pos-n:hover, .hw.pos-n:focus, .hw.pos-n.tt-active{ background:rgba(62,92,107,0.14); }
+  .hw.added-flash{ background:rgba(91,107,76,0.35) !important; }
+
+  .badge{
+    position:absolute; top:-4px; right:-4px; background:var(--wine); color:var(--wine-ink);
+    font-family:'IBM Plex Mono',monospace; font-size:0.6rem; min-width:16px; height:16px;
+    border-radius:8px; display:flex; align-items:center; justify-content:center; padding:0 3px;
+  }
+  .legend-btn{ position:relative; }
+
+  .toast{
+    position:fixed; left:50%; bottom:calc(24px + env(safe-area-inset-bottom)); transform:translateX(-50%) translateY(10px);
+    background:var(--ink); color:var(--card); font-family:'Work Sans',sans-serif; font-size:0.85rem;
+    padding:10px 18px; border-radius:999px; z-index:70; opacity:0; pointer-events:none;
+    transition:opacity 0.2s ease, transform 0.2s ease; box-shadow:0 8px 24px rgba(0,0,0,0.25);
+    max-width:85vw; text-align:center;
+  }
+  .toast.show{ opacity:1; transform:translateX(-50%) translateY(0); }
+
+  .phrase-pill{
+    position:fixed; z-index:61; background:var(--olive); color:var(--wine-ink);
+    font-family:'Work Sans',sans-serif; font-size:0.82rem; font-weight:600;
+    padding:8px 16px; border-radius:999px; box-shadow:0 6px 16px rgba(0,0,0,0.28);
+    opacity:0; transform:translateY(4px) scale(0.96); pointer-events:none;
+    transition:opacity 0.14s ease, transform 0.14s ease; cursor:pointer; border:none;
+  }
+  .phrase-pill.show{ opacity:1; transform:translateY(0) scale(1); pointer-events:auto; }
+
+  .footnav{
+    display:flex; gap:10px; margin-top:22px;
+  }
+  .footnav button{
+    flex:1; padding:12px; border-radius:12px; border:1px solid var(--line);
+    background:var(--card); font-family:'Work Sans',sans-serif; font-size:0.85rem;
+    font-weight:500; cursor:pointer; color:var(--ink);
+  }
+  .footnav button.primary{ background:var(--wine); color:var(--wine-ink); border-color:var(--wine); }
+  .footnav button:disabled{ opacity:0.35; }
+
+  .appendix-btn{
+    display:block; width:100%; text-align:center; margin-top:6px;
+    font-family:'IBM Plex Mono',monospace; font-size:0.78rem; color:var(--shutter);
+    background:none; border:none; padding:10px; cursor:pointer; text-decoration:underline;
+  }
+
+  /* ---------- tooltip (the signature "hang tag") ---------- */
+  .tag-tip{
+    position:fixed; z-index:62; background:var(--wine); color:var(--wine-ink);
+    font-family:'IBM Plex Mono',monospace; font-size:0.86rem; font-weight:500;
+    padding:7px 8px 7px 20px; border-radius:3px 10px 10px 3px;
+    clip-path:polygon(10px 0, 100% 0, 100% 100%, 10px 100%, 0 50%);
+    box-shadow:0 6px 16px rgba(0,0,0,0.28);
+    opacity:0; transform:translateY(4px) scale(0.96); pointer-events:none;
+    transition:opacity 0.14s ease, transform 0.14s ease;
+    max-width:78vw; white-space:nowrap;
+    display:flex; align-items:center; gap:8px;
+  }
+  .tag-tip::after{
+    content:""; position:absolute; left:6px; top:50%; width:4px; height:4px;
+    background:var(--wine-ink); border-radius:50%; transform:translateY(-50%); opacity:0.6;
+  }
+  .tag-tip.show{ opacity:1; transform:translateY(0) scale(1); pointer-events:auto; }
+  .tt-add{
+    flex:none; width:20px; height:20px; border-radius:50%; border:1px solid rgba(245,234,220,0.5);
+    background:transparent; color:var(--wine-ink); font-size:0.85rem; line-height:1; cursor:pointer;
+    display:flex; align-items:center; justify-content:center; padding:0;
+  }
+  .tt-add:active{ background:rgba(245,234,220,0.25); }
+
+  /* ---------- flashcards ---------- */
+  .fc-head{ display:flex; align-items:center; justify-content:space-between; margin-bottom:16px; }
+  .fc-controls{ display:flex; gap:8px; margin-bottom:16px; flex-wrap:wrap; }
+  .seg{ display:flex; border:1px solid var(--line); border-radius:10px; overflow:hidden; flex:1; min-width:140px; }
+  .seg button{
+    flex:1; padding:9px 6px; border:none; background:var(--card); font-family:'Work Sans',sans-serif;
+    font-size:0.78rem; font-weight:500; color:var(--muted); cursor:pointer;
+  }
+  .seg button.active{ background:var(--wine); color:var(--wine-ink); }
+  .studybtn{
+    width:100%; padding:13px; border-radius:12px; border:none; background:var(--wine); color:var(--wine-ink);
+    font-family:'Work Sans',sans-serif; font-weight:600; font-size:0.92rem; cursor:pointer; margin-bottom:16px;
+  }
+  .studybtn:disabled{ opacity:0.35; }
+  .fc-empty{
+    text-align:center; padding:40px 20px; color:var(--muted); font-family:'Fraunces',serif; font-style:italic;
+  }
+  .fc-row{
+    display:flex; align-items:flex-start; justify-content:space-between; gap:10px;
+    background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px 14px; margin-bottom:8px;
+  }
+  .fc-row .fr{ font-family:'Fraunces',serif; font-weight:500; font-size:1rem; }
+  .fc-row .en{ font-family:'Work Sans',sans-serif; font-size:0.8rem; color:var(--muted); font-style:italic; margin-top:2px; }
+  .fc-row .type-tag{
+    font-family:'IBM Plex Mono',monospace; font-size:0.62rem; color:var(--shutter); text-transform:uppercase;
+    letter-spacing:0.04em; margin-top:4px;
+  }
+  .fc-del{
+    flex:none; width:26px; height:26px; border-radius:50%; border:1px solid var(--line); background:transparent;
+    color:var(--muted); font-size:0.9rem; cursor:pointer;
+  }
+
+  .study-wrap{ display:flex; flex-direction:column; align-items:center; padding-top:10px; }
+  .study-progress{
+    font-family:'IBM Plex Mono',monospace; font-size:0.75rem; color:var(--muted); margin-bottom:14px;
+  }
+  .study-card{
+    width:100%; min-height:220px; background:var(--card); border:1px solid var(--line); border-radius:20px;
+    display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center;
+    padding:30px 20px; cursor:pointer; position:relative;
+  }
+  .study-card .sc-lang{
+    font-family:'IBM Plex Mono',monospace; font-size:0.65rem; text-transform:uppercase; letter-spacing:0.08em;
+    color:var(--muted); position:absolute; top:16px; left:20px;
+  }
+  .study-card .sc-main{ font-family:'Fraunces',serif; font-size:1.5rem; font-weight:600; line-height:1.3; }
+  .study-card .sc-ph{ font-family:'IBM Plex Mono',monospace; font-size:0.85rem; color:var(--wine); margin-top:10px; }
+  .study-card .sc-hint{
+    font-family:'Work Sans',sans-serif; font-size:0.78rem; color:var(--muted); margin-top:18px;
+  }
+  .study-nav{ display:flex; gap:10px; width:100%; margin-top:18px; }
+  .study-nav button{
+    flex:1; padding:12px; border-radius:12px; border:1px solid var(--line); background:var(--card);
+    font-family:'Work Sans',sans-serif; font-weight:500; font-size:0.85rem; cursor:pointer; color:var(--ink);
+  }
+  .study-nav button.primary{ background:var(--wine); color:var(--wine-ink); border-color:var(--wine); }
+  .study-end{
+    display:flex; gap:10px; margin-top:8px; width:100%;
+  }
+  .study-end button{ flex:1; }
+
+  /* ---------- legend popover ---------- */
+  .legend-pop{
+    position:fixed; z-index:60; top:60px; right:16px; max-width:260px;
+    background:var(--card); border:1px solid var(--line); border-radius:12px;
+    padding:14px 16px; box-shadow:0 10px 30px rgba(0,0,0,0.2);
+    opacity:0; transform:translateY(-6px); pointer-events:none;
+    transition:opacity 0.15s ease, transform 0.15s ease;
+  }
+  .legend-pop.show{ opacity:1; transform:translateY(0); pointer-events:auto; }
+  .legend-pop h5{ margin:0 0 8px; font-family:'Fraunces',serif; font-size:0.95rem; color:var(--wine); }
+  .legend-pop p{ margin:0 0 6px; font-size:0.8rem; line-height:1.4; }
+  .legend-pop code{ font-family:'IBM Plex Mono',monospace; background:var(--paper); padding:1px 5px; border-radius:4px; }
+
+  @media (prefers-reduced-motion: reduce){
+    *{ transition:none !important; }
+  }
+
+  @media (min-width:720px){
+    main{ max-width:720px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="brand">
+    <div>
+      <h1>Carnet de Conversation</h1>
+      <div class="sub" id="dayCounter">31 jours · Cebazan</div>
+    </div>
+    <div style="display:flex; gap:8px;">
+      <button class="legend-btn" id="cardsBtn" aria-label="Flashcards">✚<span class="badge" id="cardsBadge" hidden>0</span></button>
+      <button class="legend-btn" id="legendBtn" aria-label="Pronunciation legend">?</button>
+    </div>
+  </div>
+  <div class="navbar" id="readerNav">
+    <button class="arrowbtn" id="prevBtn" aria-label="Previous day">‹</button>
+    <div class="navpill" id="navOpenBtn"><span>Day</span> <b id="navLabel">1</b></div>
+    <button class="arrowbtn" id="nextBtn" aria-label="Next day">›</button>
+  </div>
+  <div class="navbar" id="cardsNav" style="display:none;">
+    <div class="navpill" id="backToReaderBtn" style="flex:1;">← Back to Carnet</div>
+  </div>
+</header>
+
+<div class="legend-pop" id="legendPop">
+  <h5>Reading the tags</h5>
+  <p>Tap or hover any underlined word for its pronunciation.</p>
+  <p><span style="color:#7C2A34;">●</span> verb · <span style="color:#5B6B4C;">●</span> adjective · <span style="color:#3E5C6B;">●</span> noun</p>
+  <p><code>N</code> — nasalize the vowel before it · <code>uh</code> — the "eu" in <em>peu</em> · CAPS = stressed syllable</p>
+  <p>Press and hold a word — or the <b>+</b> in its tag — to save it as a flashcard. Select a phrase for the same option.</p>
+</div>
+
+<div class="drawer-backdrop" id="drawerBackdrop"></div>
+<div class="drawer" id="drawer">
+  <div class="drawer-handle"></div>
+  <div id="drawerContent"></div>
+</div>
+
+<main id="main"></main>
+
+<div class="tag-tip" id="tagTip">
+  <span class="tt-text"></span>
+  <button class="tt-add" id="ttAdd" aria-label="Add word to flashcards">+</button>
+</div>
+<div class="phrase-pill" id="phrasePill">+ Add phrase</div>
+<div class="toast" id="toast"></div>
+
+<script id="dataStore" type="application/json">
+{"weeks": [{"num": 1, "title": "Automate the openers", "goal": "Never freeze in the first 30 seconds of an encounter.", "days": [{"day": 1, "title": "The village greeting ladder", "sections": [{"heading": "The ladder (formal → friendly)", "type": "pairs", "items": [{"fr": "Bonjour, {{madame::mah-DAHM::n::madam}} / {{monsieur::muh-SYUH::n::sir}}.", "en": "Hello, madam / sir. (neutral, always safe)"}, {"fr": "Bonjour ! Ça {{va::vah::v::goes}} ?", "en": "Hello! How's it going? (you know them a little)"}, {"fr": "Salut ! Alors, ça {{va::vah::v::goes}} ou quoi ?", "en": "Hi! So, how are you doing or what? (friends)"}, {"fr": "Adieu ! Alors, quoi de {{neuf::nuhf::adj::new}} ?", "en": "Hey! So, what's new? (southern greeting — adieu means \"hi\" here, not \"farewell\")"}]}, {"heading": "Replies", "type": "pairs", "items": [{"fr": "Ça {{va::vah::v::goes}}, ça {{va::vah::v::goes}}. Et vous ?", "en": "Fine, fine. And you?"}, {"fr": "{{Tranquille::trahn-KEEL::adj::calm / easygoing}}.", "en": "All good / taking it easy."}, {"fr": "On {{fait::feh::v::does / makes}} {{aller::ah-LAY::v::to go}}.", "en": "Getting by / can't complain."}]}, {"heading": "Drill script — run all 10, out loud", "type": "dialogue", "items": [{"label": "Postman", "fr": "Bonjour ! Merci, {{bonne::bun::adj::good}} {{journée::zhoor-NAY::n::day}} !", "en": "Hello! Thanks, have a good day!"}, {"label": "Unknown neighbour", "fr": "Bonjour {{madame::mah-DAHM::n::madam}}. {{Belle::behl::adj::beautiful}} {{journée::zhoor-NAY::n::day}}, hein ?", "en": "Hello madam. Lovely day, isn't it?"}, {"label": "Known neighbour", "fr": "Bonjour Jean-Marc ! Ça {{va::vah::v::goes}} ?", "en": "Hello Jean-Marc! How's it going?"}, {"label": "Reply", "fr": "Ça {{va::vah::v::goes}}, ça {{va::vah::v::goes}}. Et vous, ça {{va::vah::v::goes}} ?", "en": "Fine, fine. And you, all well?"}, {"label": "Boulangère", "fr": "Bonjour ! Alors, qu'{{est::eh::v::is}}-ce qu'il me {{reste::rest::v::have left / stay}} de {{beau::boh::adj::handsome / lovely}} aujourd'hui ?", "en": "Hello! So, what lovely things have you got left for me today?"}, {"label": "Friend", "fr": "Salut ! Alors, quoi de {{neuf::nuhf::adj::new}} ?", "en": "Hi! So, what's new?"}, {"label": "Reply", "fr": "Oh, pas {{grand::grahn::adj::big}}-{{chose::shohz::n::thing}}. Le {{jardin::zhar-DAN::n::garden}}, la {{piscine::pee-SEEN::n::pool}}, la {{routine::roo-TEEN::n::routine}} quoi.", "en": "Oh, not much. The garden, the pool — the usual, you know."}, {"label": "Friend, southern", "fr": "Adieu ! Ça {{fait::feh::v::does / makes}} un bail !", "en": "Hey! It's been ages!"}, {"label": "Reply", "fr": "Eh oui ! Trop longtemps. Ça me {{fait::feh::v::does / makes}} {{plaisir::pleh-ZEER::n::pleasure}} de te {{voir::vwahr::v::to see}}.", "en": "Yes indeed! Too long. It's good to see you."}, {"label": "Anyone, winter", "fr": "Bonjour ! On se les {{gèle::zhel::v::freezes}} ce {{matin::mah-TAN::n::morning}}, non ?", "en": "Hello! We're freezing this morning, aren't we? (summer: Il fait déjà chaud !)"}]}, {"heading": null, "type": "note", "text": "Drill: run all 10 lines above out loud, varying the register each time. Record yourself once and listen back."}]}, {"day": 2, "title": "Weather as a social tool", "sections": [{"heading": "Six weather reactions + opinions", "type": "pairs", "items": [{"fr": "Il {{fait::feh::v::does / makes}} {{lourd::loor::adj::heavy / muggy}} aujourd'hui, non ? Franchement, j'en {{peux::puh::v::can}} plus, vivement {{l'orage::loh-RAHZH::n::the storm}}.", "en": "It's muggy today, isn't it? Honestly, I can't take any more — bring on the storm."}, {"fr": "Ça {{caille::kie::v::is freezing (slang)}} ce {{matin::mah-TAN::n::morning}} ! {{Remarque::ruh-MARK::v::mind you}}, {{c'est::seh::v::it is}} {{bon::bohn::adj::good}} pour {{tuer::tew-AY::v::to kill}} les {{moustiques::moo-STEEK::n::mosquitoes}}.", "en": "It's freezing this morning! Mind you, it's good for killing the mosquitoes."}, {"fr": "Quel {{vent::vahn::n::wind}} ! {{C'est::seh::v::it is}} la {{tramontane::trah-mohn-TAHN::n::the tramontane (local wind)}}, ça ? Au moins, ça {{sèche::sesh::v::dries}} le {{linge::lanzh::n::washing / laundry}}.", "en": "What a wind! Is that the tramontane? At least it dries the washing."}, {"fr": "On {{va::vah::v::goes}} vers {{l'orage::loh-RAHZH::n::the storm}}, je {{crois::krwah::v::think / believe}}. Tant mieux, le {{jardin::zhar-DAN::n::garden}} en {{a::ah::v::has}} {{besoin::buh-ZWAN::n::need}}.", "en": "I think we're heading for a storm. Good thing too — the garden needs it."}, {"fr": "Encore une {{journée::zhoor-NAY::n::day}} de {{canicule::kah-nee-KEWL::n::heatwave}}. Heureusement qu'on {{a::ah::v::has}} la {{piscine::pee-SEEN::n::pool}}.", "en": "Another heatwave day. Thank goodness we've got the pool."}, {"fr": "Il {{a::ah::v::has}} {{plu::plew::v::rained}} cette {{nuit::nwee::n::night}}, vous {{avez::ah-VAY::v::have}} {{vu::vew::v::seen}} ? Ça {{fait::feh::v::does / makes}} du bien, ça {{faisait::fuh-ZEH::v::was doing}} des {{semaines::suh-MEN::n::weeks}}.", "en": "It rained last night, did you see? It does us good — it had been weeks."}]}, {"heading": null, "type": "note", "text": "Drill: on the walk, describe what the sky is actually doing with the closest template, then add the opinion. Run all six anyway, adapting."}]}, {"day": 3, "title": "The dog as conversation engine", "sections": [{"heading": "Questions you ask them", "type": "pairs", "items": [{"fr": "Il {{est::eh::v::is}} {{adorable::ah-doh-RAHBL::adj::adorable}} ! {{C'est::seh::v::it is}} quelle {{race::rahss::n::breed}} ?", "en": "He's adorable! What breed is he?"}, {"fr": "Il {{est::eh::v::is}} {{gentil::zhahn-TEE::adj::kind / friendly}} ? Je {{peux::puh::v::can}} le {{caresser::kah-reh-SAY::v::to stroke}} ?", "en": "Is he friendly? Can I stroke him?"}, {"fr": "Elle {{a::ah::v::has}} quel {{âge::ahzh::n::age}} ?", "en": "How old is she?"}, {"fr": "Il {{s'entend::sahn-TAHN::v::gets on}} bien avec les {{autres::ohtr::adj::other}} {{chiens::shyeN::n::dogs}} ?", "en": "Does he get on well with other dogs?"}, {"fr": "Vous le {{promenez::prom-NAY::v::walk (a dog)}} toujours par ici ?", "en": "Do you always walk him around here?"}]}, {"heading": "Your polished answers about Moo", "type": "pairs", "items": [{"fr": "{{C'est::seh::v::it is}} une cocker {{anglaise::ahn-GLEHZ::adj::English}}. Elle {{s'appelle::sah-PEL::v::is called}} Moo.", "en": "She's an English cocker spaniel. Her name's Moo."}, {"fr": "Elle {{a::ah::v::has}} X ans, mais elle se {{comporte::kohn-PORT::v::behaves}} comme un {{chiot::shyoh::n::puppy}}.", "en": "She's X years old, but she acts like a puppy."}, {"fr": "Elle {{est::eh::v::is}} {{adorable::ah-doh-RAHBL::adj::adorable}}, mais complètement {{folle::fol::adj::mad / crazy}}. Dès qu'elle {{voit::vwah::v::sees}} de l'eau, {{c'est::seh::v::it is}} {{fini::fee-NEE::adj::finished}}.", "en": "She's adorable, but completely mad. The moment she sees water, it's all over."}, {"fr": "Elle {{est::eh::v::is}} {{gentille::zhahn-TEE-yuh::adj::kind / friendly}}, oui, elle {{adore::ah-DOR::v::loves}} tout le {{monde::mohnd::n::world / everyone}}. {{C'est::seh::v::it is}} un {{chien::shyeN::n::dog}} de {{compagnie::kohn-pah-NYEE::n::company / companionship}}, pas un {{chien::shyeN::n::dog}} de {{garde::gard::n::guard}} !", "en": "She's friendly, yes — she loves everyone. She's a companion dog, not a guard dog!"}]}, {"heading": "Drill dialogue — both voices, twice through", "type": "dialogue", "items": [{"fr": "Oh, il {{est::eh::v::is}} {{mignon::mee-NYOHN::adj::cute}} ! {{C'est::seh::v::it is}} quelle {{race::rahss::n::breed}} ?", "en": "Oh, he's cute! What breed is he?"}, {"fr": "{{C'est::seh::v::it is}} une cocker. Elle {{s'appelle::sah-PEL::v::is called}} Moo. Et le {{vôtre::VOHTR::n::yours}}, {{c'est::seh::v::it is}} quoi ?", "en": "She's a cocker. Her name's Moo. And yours, what is he?"}, {"fr": "Un {{griffon::gree-FOHN::n::griffon (dog breed)}}. Il {{a::ah::v::has}} huit ans.", "en": "A griffon. He's eight."}, {"fr": "Il {{est::eh::v::is}} {{beau::boh::adj::handsome / lovely}}. Ils {{s'entendent::sahn-TAHND::v::get on}} bien, on {{dirait::dee-REH::v::would say / fancy}} !", "en": "He's handsome. They seem to be getting on well!"}, {"fr": "Oui, tant mieux. {{Allez::ah-LAY::v::go / come on}}, {{bonne::bun::adj::good}} {{promenade::prom-NAHD::n::walk}} !", "en": "Yes, thankfully. Right — enjoy your walk!"}, {"fr": "Merci, à vous aussi !", "en": "Thanks, you too!"}]}]}, {"day": 4, "title": "Buying with personality", "sections": [{"heading": "The upgrade phrases", "type": "pairs", "items": [{"fr": "Qu'{{est::eh::v::is}}-ce que vous me {{conseillez::kon-say-YAY::v::recommend}} ?", "en": "What do you recommend?"}, {"fr": "Il {{est::eh::v::is}} {{bon::bohn::adj::good}}, celui-là ?", "en": "Is that one good?"}, {"fr": "Qu'{{est::eh::v::is}}-ce qui {{est::eh::v::is}} de {{saison::seh-ZOHN::n::season}} en ce moment ?", "en": "What's in season at the moment?"}, {"fr": "Vous en {{avez::ah-VAY::v::have}} encore du {{même::mehm::adj::same}} que la {{dernière::dehr-NYEHR::adj::last}} fois ? Il {{était::ay-TEH::v::was}} {{excellent::ek-seh-LAHN::adj::excellent}}.", "en": "Do you still have the same one as last time? It was excellent."}, {"fr": "Mettez-m'en un peu plus, tant qu'on y {{est::eh::v::is}}.", "en": "Go on, give me a bit more while we're at it."}, {"fr": "{{C'est::seh::v::it is}} pour ce {{soir::swahr::n::evening}} / pour dans deux jours.", "en": "It's for tonight / for two days from now. (crucial for cheese and melons)"}]}, {"heading": "Fromager", "type": "dialogue", "items": [{"fr": "Bonjour ! Je {{cherche::shersh::v::look for}} quelque {{chose::shohz::n::thing}} de {{crémeux::kray-MUH::adj::creamy}}, pas trop {{fort::for::adj::strong}}. Qu'{{est::eh::v::is}}-ce que vous me {{conseillez::kon-say-YAY::v::recommend}} ?", "en": "Hello! I'm looking for something creamy, not too strong. What do you recommend?"}, {"fr": "{{J'ai::zhay::v::I have}} un Saint-Marcellin qui {{est::eh::v::is}} {{parfait::par-FEH::adj::perfect}}, là.", "en": "I've got a Saint-Marcellin that's just perfect right now."}, {"fr": "Il {{est::eh::v::is}} {{prêt::preh::adj::ready}} pour ce {{soir::swahr::n::evening}} ?", "en": "Is it ready for tonight?"}, {"fr": "{{Impeccable::an-peh-KAHBL::adj::perfect}} pour ce {{soir::swahr::n::evening}}.", "en": "Perfect for tonight."}, {"fr": "{{Allez::ah-LAY::v::go / come on}}, je vous {{fais::feh::v::do / make}} {{confiance::kohn-fyAHNSS::n::trust}}. Et un {{morceau::mor-SOH::n::piece}} de {{tomme::tum::n::tomme (cheese)}} aussi.", "en": "Go on then, I trust you. And a piece of tomme as well."}]}, {"heading": "Maraîcher", "type": "dialogue", "items": [{"fr": "Bonjour ! Elles {{viennent::vyen::v::come}} d'où, vos {{tomates::toh-MAHT::n::tomatoes}} ?", "en": "Hello! Where are your tomatoes from?"}, {"fr": "D'ici, de Maraussan.", "en": "From here — from Maraussan."}, {"fr": "{{Parfait::par-FEH::adj::perfect}}. Mettez-m'en un {{kilo::kee-LOH::n::kilo}}. Et les {{melons::muh-LOHN::n::melons}}, ils {{sont::sohn::v::are}} {{bons::bohn::adj::good}} ?", "en": "Perfect. Give me a kilo. And the melons — are they good?"}, {"fr": "Ils {{sont::sohn::v::are}} {{sucrés::sew-KRAY::adj::sweet}} comme tout.", "en": "They're sweet as anything."}, {"fr": "Alors deux. {{C'est::seh::v::it is}} pour ce week-end.", "en": "Two, then. They're for this weekend."}]}, {"heading": "Boulanger", "type": "dialogue", "items": [{"fr": "Bonjour ! Une {{tradition::trah-dee-syOHN::n::tradition}}, s'il vous {{plaît::pleh::v::pleases}}. Bien {{cuite::kweet::adj::baked / cooked}} si vous {{avez::ah-VAY::v::have}}.", "en": "Hello! One \"tradition\" baguette, please. Well-baked if you have one."}, {"fr": "Il me {{reste::rest::v::have left / stay}} celle-là.", "en": "I've got that one left."}, {"fr": "{{Parfaite::par-FET::adj::perfect}}. Et {{c'est::seh::v::it is}} quoi, ça, là-bas ? Ça {{a::ah::v::has}} {{l'air::lehr::n::the look / air}} {{bon::bohn::adj::good}}.", "en": "Perfect. And what's that over there? It looks good."}, {"fr": "{{C'est::seh::v::it is}} une {{fougasse::foo-GAHSS::n::fougasse (bread)}} aux {{olives::oh-LEEV::n::olives}}.", "en": "It's an olive fougasse."}, {"fr": "{{Allez::ah-LAY::v::go / come on}}, vous {{m'avez::mah-VAY::v::have (…me)}} {{convaincu::kohn-van-KEW::v::convinced}}. {{Bonne::bun::adj::good}} {{journée::zhoor-NAY::n::day}} !", "en": "Go on, you've convinced me. Have a good day!"}]}]}, {"day": 5, "title": "The exit", "sections": [{"heading": "Exit lines by situation", "type": "pairs", "items": [{"fr": "{{Bon::bohn::adj::good}}, je vous {{laisse::less::v::let / leave}} ! {{Bonne::bun::adj::good}} {{journée::zhoor-NAY::n::day}} !", "en": "Right, I'll let you get on! Have a good day! (neutral)"}, {"fr": "{{Allez::ah-LAY::v::go / come on}}, {{bonne::bun::adj::good}} {{continuation::kohn-tee-nwah-syOHN::n::continuation}} ! À bientôt !", "en": "Right then, all the best! See you soon! (warm)"}, {"fr": "Il {{faut::foh::v::is necessary}} que je {{file::feel::v::dash off}}, Moo {{s'impatiente::saN-pah-syAHNt::v::gets impatient}}.", "en": "I have to dash — Moo's getting impatient."}, {"fr": "{{J'ai::zhay::v::I have}} un truc sur le {{feu::fuh::n::fire / stove}}.", "en": "I've got something on the stove."}, {"fr": "On se {{voit::vwah::v::sees}} samedi au {{marché::mar-SHAY::n::market}} ?", "en": "See you Saturday at the market?"}, {"fr": "Il {{faut::foh::v::is necessary}} qu'on se {{fasse::fass::v::do (subj.)}} un apéro un de ces jours !", "en": "We must have drinks together one of these days!"}, {"fr": "{{Allez::ah-LAY::v::go / come on}}, adieu !", "en": "Right, bye! (the southern seal)"}]}, {"heading": "Drill — 8 micro-conversations (template, vary the middle)", "type": "dialogue", "items": [{"fr": "Bonjour ! Ça {{va::vah::v::goes}} ?", "en": "Hello! How's it going?"}, {"fr": "Ça {{va::vah::v::goes}} ! [weather / dog / weekend, one sentence]", "en": "Fine! [your sentence]"}, {"fr": "Ah, très bien ! / Tant mieux !", "en": "Oh, very good! / Glad to hear it!"}, {"fr": "[EXIT LINE — under 2 seconds]", "en": "—"}]}]}, {"day": 6, "title": "Filler sounds & hesitation", "sections": [{"heading": "Your new toolkit", "type": "pairs", "items": [{"fr": "euh…", "en": "um…"}, {"fr": "bah…", "en": "well…"}, {"fr": "du coup…", "en": "so / as a result…"}, {"fr": "enfin…", "en": "I mean…"}, {"fr": "tu {{vois::vwah::v::see}}", "en": "you see"}, {"fr": "bref", "en": "anyway / in short"}, {"fr": "genre", "en": "like"}, {"fr": "comment {{dire::deer::v::to say}}…", "en": "how to put it…"}, {"fr": "{{attends::ah-TAHN::v::wait}}…", "en": "hang on…"}]}, {"heading": "Model monologue (kitchen) — imitate the rhythm", "type": "dialogue", "items": [{"fr": "Alors, ma {{cuisine::kwee-ZEEN::n::kitchen / cooking}}… euh… bah, elle {{est::eh::v::is}} pas très {{grande::grahnd::adj::big}}, mais {{bon::bohn::adj::good}}.", "en": "So, my kitchen… um… well, it's not very big, but still."}, {"fr": "Du coup, on {{a::ah::v::has}} {{mis::mee::v::put}} les {{casseroles::kass-ROHL::n::saucepans}}… euh… comment {{dire::deer::v::to say}}… {{suspendues::sew-spahn-DEW::adj::hanging}}, tu {{vois::vwah::v::see}}, au-dessus du {{plan::plahn::n::plan}} de {{travail::trah-VIGH::n::work}}.", "en": "So we put the saucepans… um… how to put it… hanging, you see, above the worktop."}, {"fr": "Ce que {{j'adore::zhah-DOR::v::I love}}, {{c'est::seh::v::it is}}… enfin… {{c'est::seh::v::it is}} le coin {{épices::ay-PEESS::n::spices}}.", "en": "What I love is… I mean… it's the spice corner."}, {"fr": "Parce que moi, je {{cuisine::kwee-ZEEN::n::kitchen / cooking}}… genre… {{fusion::few-zyOHN::n::fusion}}, quoi.", "en": "Because me, I cook… like… fusion, you know."}, {"fr": "Bref, {{c'est::seh::v::it is}} le {{bordel::bor-DEL::n::mess (informal)}}, mais {{c'est::seh::v::it is}} MON {{bordel::bor-DEL::n::mess (informal)}}.", "en": "Anyway, it's a mess, but it's MY mess."}]}, {"heading": null, "type": "note", "text": "Drill: describe your own kitchen for 10 minutes in this style. Every hesitation must be a French noise — never silence, never \"um\"."}]}, {"day": 7, "title": "Consolidation + live mission", "sections": [{"heading": null, "type": "note", "text": "Drill: rerun your 3 weakest days' scripts. Then record today's version of the Day 1 ladder — keep it for the Day 31 comparison."}, {"heading": "Mission script (starter)", "type": "dialogue", "items": [{"fr": "Bonjour ! Alors, ça {{va::vah::v::goes}} avec cette {{chaleur::shah-LUR::n::heat}} ?", "en": "Hello! So, how are you coping with this heat?"}, {"fr": "(them: anything)", "en": "—"}, {"fr": "Ah {{bon::bohn::adj::good}} ? Nous, heureusement qu'on {{a::ah::v::has}} la {{piscine::pee-SEEN::n::pool}}. {{Bon::bohn::adj::good}}, je vous {{laisse::less::v::let / leave}} — {{bonne::bun::adj::good}} {{journée::zhoor-NAY::n::day}} !", "en": "Really? Us, thank goodness we've got the pool. Right, I'll let you get on — have a good day!"}]}, {"heading": null, "type": "note", "text": "Two turns past bonjour = mission accomplished."}]}]}, {"num": 2, "title": "Talk about your life fluently", "goal": "A polished, instant answer to everything neighbours actually ask you.", "days": [{"day": 8, "title": "Your story in 60 seconds", "sections": [{"heading": "Model script — adapt every bracket, then drill 5×", "type": "dialogue", "items": [{"fr": "Alors, nous, on {{est::eh::v::is}} {{anglais::ahn-GLEH::adj::English}}. On {{s'est::seh::v::(reflexive 'has')}} {{installés::an-stah-LAY::v::settled}} ici il y {{a::ah::v::has}} X ans, près de Béziers.", "en": "So, we're English. We settled here X years ago, near Béziers."}, {"fr": "Au {{début::day-BEW::n::start}}, {{c'était::seh-TEH::v::it was}} les {{vacances::vah-KAHNSS::n::holidays}}, et puis on {{est::eh::v::is}} {{tombés::tohn-BAY::v::fallen}} {{amoureux::ah-moo-RUH::adj::in love}} de la {{région::ray-zhyOHN::n::region}} — le {{soleil::soh-LAY::n::sun}}, les vignes, le {{rythme::reetm::n::pace}} de {{vie::vee::n::life}}.", "en": "At first it was holidays, and then we fell in love with the region — the sun, the vines, the pace of life."}, {"fr": "Ma femme {{s'appelle::sah-PEL::v::is called}} Bee. Sa {{mère::mehr::n::mother}} {{vit::vee::v::lives}} toujours en Angleterre, donc on y {{retourne::ruh-TOORN::v::go back}} de {{temps::tahn::n::weather / time}} en {{temps::tahn::n::weather / time}}.", "en": "My wife's called Bee. Her mother still lives in England, so we go back from time to time."}, {"fr": "Ici, on {{a::ah::v::has}} une {{maison::meh-ZOHN::n::house}} avec un {{jardin::zhar-DAN::n::garden}} et une {{piscine::pee-SEEN::n::pool}} — la {{piscine::pee-SEEN::n::pool}}, {{c'est::seh::v::it is}} du {{travail::trah-VIGH::n::work}}, mais je ne {{regrette::ruh-GRET::v::regret}} rien.", "en": "Here we've got a house with a garden and a pool — the pool is work, but I don't regret a thing."}, {"fr": "Et franchement ? On ne {{reviendrait::ruh-vyen-DREH::v::would come back}} pas en {{arrière::ah-RYEHR::n::back}}.", "en": "And honestly? We wouldn't go back."}]}, {"heading": "Add-ons for follow-up questions", "type": "pairs", "items": [{"fr": "Ce qui nous {{manque::mahnk::v::miss / lack}} ? La {{famille::fah-MEEY::n::family}}, évidemment. Et le {{cheddar::sheh-DAR::n::cheddar}}, un peu.", "en": "What do we miss? Family, obviously. And cheddar, a bit."}, {"fr": "Le plus {{dur::dewr::adj::hard}}, {{c'était::seh-TEH::v::it was}} {{l'administration::lad-mee-nee-strah-syOHN::n::the paperwork}}. Mais {{bon::bohn::adj::good}}, ça {{forme::form::v::builds / forms}} le {{caractère::kah-rak-TEHR::n::character}} !", "en": "The hardest part was the paperwork. But hey, it builds character!"}]}]}, {"day": 9, "title": "The house and garden", "sections": [{"heading": "Key vocab in sentences", "type": "pairs", "items": [{"fr": "On {{a::ah::v::has}} {{fait::feh::v::does / makes}} pas mal de {{travaux::trah-VOH::n::building work}}.", "en": "We've done quite a lot of work on the house."}, {"fr": "Il {{faut::foh::v::is necessary}} que je {{taille::tie::v::prune}} les {{oliviers::oh-lee-vyAY::n::olive trees}}.", "en": "I need to prune the olive trees."}, {"fr": "{{J'arrose::zhah-ROHZ::v::I water}} le {{soir::swahr::n::evening}}, sinon ça {{grille::greey::v::scorches}}.", "en": "I water in the evening, otherwise everything scorches."}, {"fr": "{{J'ai::zhay::v::I have}} {{planté::plahn-TAY::v::planted}} un {{mûrier::mew-ree-AY::n::mulberry tree}} au {{printemps::pran-TAHN::n::spring}}.", "en": "I planted a mulberry tree in the spring."}, {"fr": "Le {{potager::poh-tah-ZHAY::n::vegetable garden}}, {{c'est::seh::v::it is}} ma femme la {{chef::shef::n::boss / chef}}.", "en": "The vegetable garden — my wife's the boss of that."}]}, {"heading": "Model garden-tour monologue — perform, then do your own", "type": "dialogue", "items": [{"fr": "Alors, {{viens::vyeN::v::come}}, je te {{fais::feh::v::do / make}} le {{tour::toor::n::tour / turn}}.", "en": "Right, come on, I'll give you the tour."}, {"fr": "Là, {{c'est::seh::v::it is}} la {{terrasse::teh-RAHSS::n::terrace}} — on y {{vit::vee::v::lives}} six mois par an, en {{fait::feh::v::does / makes}}.", "en": "There's the terrace — we basically live on it six months a year."}, {"fr": "Ici, {{j'ai::zhay::v::I have}} {{planté::plahn-TAY::v::planted}} un {{mûrier::mew-ree-AY::n::mulberry tree}} ; il {{vient::vyeN::v::comes}} d'une {{pépinière::pay-pee-NYEHR::n::nursery}} de Villeneuve-lès-Béziers.", "en": "Here I planted a mulberry tree; it came from a nursery in Villeneuve-lès-Béziers."}, {"fr": "Là-bas, le {{potager::poh-tah-ZHAY::n::vegetable garden}}… {{bon::bohn::adj::good}}, {{résultats::ray-zewl-TAH::n::results}} {{variables::vah-ree-AHBL::adj::mixed / variable}}, on {{va::vah::v::goes}} {{dire::deer::v::to say}}.", "en": "Over there, the veg patch… well, mixed results, shall we say."}, {"fr": "Et la {{piscine::pee-SEEN::n::pool}}… ah, la {{piscine::pee-SEEN::n::pool}}. Cette {{année::ah-NAY::n::year}}, l'eau me {{rend::rahn::v::makes / drives}} {{fou::foo::adj::mad / crazy}}.", "en": "And the pool… ah, the pool. This year the water is driving me mad."}, {"fr": "Trop de {{stabilisant::stah-bee-lee-ZAHN::n::stabiliser}}, du coup je {{dois::dwah::v::must}} {{utiliser::ew-tee-lee-ZAY::v::to use}} du {{chlore::klor::n::chlorine}} non {{stabilisé::stah-bee-lee-ZAY::adj::stabilised}} et {{surveiller::sur-vay-YAY::v::to watch/monitor}} ça comme le {{lait::leh::n::milk}} sur le {{feu::fuh::n::fire / stove}}.", "en": "Too much stabiliser, so I have to use unstabilised chlorine and watch it like a hawk (lit. \"like milk on the stove\")."}, {"fr": "{{Résultat::ray-zewl-TAH::n::result}} : je {{suis::swee::v::am}} {{devenu::duh-vuh-NEW::v::become}} {{chimiste::shee-MEEST::n::chemist}} malgré moi.", "en": "Result: I've become a chemist against my will."}]}]}, {"day": 10, "title": "Cooking talk", "sections": [{"heading": "Describing a dish", "type": "pairs", "items": [{"fr": "{{C'est::seh::v::it is}} un {{mélange::may-LAHNZH::n::mix}} de {{cuisine::kwee-ZEEN::n::kitchen / cooking}} {{japonaise::zhah-poh-NEHZ::adj::Japanese}} et {{antillaise::ahn-tee-YEHZ::adj::Caribbean}}.", "en": "It's a mix of Japanese and Caribbean cooking."}, {"fr": "{{C'est::seh::v::it is}} {{relevé::ruh-luh-VAY::adj::spicy / seasoned}}, mais pas {{agressif::ah-greh-SEEF::adj::aggressive}}.", "en": "It's spicy, but not aggressive."}, {"fr": "Je {{fais::feh::v::do / make}} {{mariner::mah-ree-NAY::v::to marinate}} le {{poisson::pwah-SOHN::n::fish}} dans du miso avec un peu de {{piment::pee-MAHN::n::chilli}}.", "en": "I marinate the fish in miso with a bit of chilli."}, {"fr": "Ça {{a::ah::v::has}} {{l'air::lehr::n::the look / air}} {{bizarre::bee-ZAHR::adj::strange}}, mais {{goûte::goot::v::taste}} avant de {{juger::zhew-ZHAY::v::to judge}} !", "en": "It sounds weird, but taste it before you judge!"}]}, {"heading": "Drill dialogue — the sceptical guest, both voices", "type": "dialogue", "items": [{"fr": "Alors, {{c'est::seh::v::it is}} quoi ce {{plat::plah::n::dish}} ?", "en": "So, what's this dish?"}, {"fr": "{{C'est::seh::v::it is}} de la {{truite::trweet::n::trout}} {{marinée::mah-ree-NAY::adj::marinated}} au miso et au {{piment::pee-MAHN::n::chilli}} {{antillais::ahn-tee-YEH::adj::Caribbean}}, avec des {{spaghetti::spah-geh-TEE::n::spaghetti}} à {{l'ail::lie::n::the garlic}} et au {{piment::pee-MAHN::n::chilli}}.", "en": "It's trout marinated in miso and Caribbean chilli, with garlic-chilli spaghetti."}, {"fr": "Du miso… avec du {{piment::pee-MAHN::n::chilli}} {{antillais::ahn-tee-YEH::adj::Caribbean}} ?! {{T'es::teh::v::you are}} {{sérieux::say-RYUH::adj::serious}} ?", "en": "Miso… with Caribbean chilli?! Are you serious?"}, {"fr": "Complètement ! Le miso {{apporte::ah-PORT::v::bring}} le {{côté::koh-TAY::n::side}} {{salé::sah-LAY::adj::salty}}-{{profond::proh-FOHN::adj::deep}}, et le {{piment::pee-MAHN::n::chilli}}, le {{fruité::frwee-TAY::adj::fruity}}. Ça se {{marie::mah-REE::v::goes well / marries}} très bien.", "en": "Completely! The miso brings the deep-savoury side, and the chilli brings the fruitiness. They go really well together."}, {"fr": "Mouais… {{c'est::seh::v::it is}} pas trop {{fort::for::adj::strong}} ?", "en": "Hmm… isn't it too hot?"}, {"fr": "Ça {{réveille::ray-VAY::v::wakes up}}, mais ça ne {{tue::tew::v::kills}} pas. {{Allez::ah-LAY::v::go / come on}}, {{goûte::goot::v::taste}}. Si tu {{n'aimes::nem::v::don't like}} pas, il y {{a::ah::v::has}} du {{fromage::froh-MAHZH::n::cheese}}.", "en": "It wakes you up, but it won't kill you. Go on, taste it. If you don't like it, there's cheese."}, {"fr": "…{{Bon::bohn::adj::good}}. {{C'est::seh::v::it is}} pas {{mauvais::moh-VEH::adj::bad}}, en {{fait::feh::v::does / makes}}.", "en": "…Well. It's not bad, actually."}, {"fr": "« Pas {{mauvais::moh-VEH::adj::bad}} » ! Chez les {{Anglais::ahn-GLEH::adj::English}}, {{c'est::seh::v::it is}} un {{compliment::kohn-plee-MAHN::n::compliment}} {{énorme::ay-NORM::adj::enormous}}, tu {{sais::seh::v::know}}.", "en": "\"Not bad\"! From the English, that's an enormous compliment, you know."}]}]}, {"day": 11, "title": "Bee, family, and England", "sections": [{"heading": "Your 8 instant answers", "type": "dialogue", "items": [{"fr": "Vous {{êtes::eht::v::are}} {{mariés::mah-ree-AY::adj::married}} depuis longtemps ?", "en": "Have you been married long?"}, {"fr": "Ça {{fait::feh::v::does / makes}} X ans. Elle me {{supporte::sew-PORT::v::puts up with}} encore, {{c'est::seh::v::it is}} un miracle.", "en": "It's been X years. She still puts up with me — it's a miracle."}, {"fr": "Vous {{avez::ah-VAY::v::have}} des {{enfants::ahn-FAHN::n::children}} ?", "en": "Do you have children? (your real answer, one sentence, ready)"}, {"fr": "Vous {{venez::vuh-NAY::v::come}} d'où en Angleterre ?", "en": "Whereabouts in England are you from?"}, {"fr": "De X. {{C'est::seh::v::it is}} {{joli::zho-LEE::adj::pretty}}, mais il {{pleut::pluh::v::rains}}… {{disons::dee-ZOHN::v::let's say}}… souvent.", "en": "From X. It's pretty, but it rains… let's say… often."}, {"fr": "L'Angleterre ne vous {{manque::mahnk::v::miss / lack}} pas ?", "en": "Don't you miss England?"}, {"fr": "La {{famille::fah-MEEY::n::family}}, oui. La {{météo::may-tay-OH::n::weather forecast}}, pas du tout.", "en": "The family, yes. The weather, not at all."}, {"fr": "Votre femme {{parle::parl::v::speaks}} {{français::frahn-SEH::adj::French}} ?", "en": "Does your wife speak French?"}, {"fr": "On {{apprend::ah-PRAHN::v::learns}} ensemble. On se {{corrige::koh-REEZH::v::corrects}} — ça {{finit::fee-NEE::v::ends}} parfois en {{débat::day-BAH::n::debate}}.", "en": "We're learning together. We correct each other — sometimes it ends in a debate."}, {"fr": "Et votre {{belle::behl::adj::beautiful}}-{{mère::mehr::n::mother}} ?", "en": "And your mother-in-law?"}, {"fr": "Elle {{vit::vee::v::lives}} {{seule::suhl::adj::alone}} en Angleterre. Elle se {{débrouille::day-BROOY::v::manages}} bien, mais on {{l'aide::lehd::v::help (her/him)}} à {{distance::dee-STAHNSS::n::distance}} — surtout avec la {{technologie::tek-noh-loh-ZHEE::n::technology}}.", "en": "She lives alone in England. She manages well, but we help her from a distance — especially with technology."}, {"fr": "Vous {{rentrez::rahn-TRAY::v::go back}} souvent ?", "en": "Do you go back often?"}, {"fr": "De {{temps::tahn::n::weather / time}} en {{temps::tahn::n::weather / time}}. Et la {{famille::fah-MEEY::n::family}} {{vient::vyeN::v::comes}} ici — bizarrement, surtout l'été.", "en": "From time to time. And the family comes here — strangely, mostly in summer."}, {"fr": "Pourquoi la France ?", "en": "Why France? (back to your Day 8 story, short version)"}]}]}, {"day": 12, "title": "Your week (past tense)", "sections": [{"heading": "Model narration — copy the structure with your real week", "type": "dialogue", "items": [{"fr": "Alors, ce week-end… samedi {{matin::mah-TAN::n::morning}}, je {{suis::swee::v::am}} {{allé::ah-LAY::v::gone / went}} au {{marché::mar-SHAY::n::market}}.", "en": "So, this weekend… Saturday morning I went to the market."}, {"fr": "{{J'ai::zhay::v::I have}} {{acheté::ash-TAY::v::bought}} du {{poisson::pwah-SOHN::n::fish}} et des {{légumes::lay-GEWM::n::vegetables}}, et {{j'ai::zhay::v::I have}} {{discuté::dees-kew-TAY::v::chatted}} avec le {{fromager::froh-mah-ZHAY::n::cheesemonger}} — enfin, il {{a::ah::v::has}} {{parlé::par-LAY::v::talked}}, moi {{j'ai::zhay::v::I have}} {{hoché::oh-SHAY::v::nodded}} la {{tête::teht::n::head}}.", "en": "I bought fish and vegetables, and I chatted with the cheesemonger — well, he talked, I nodded."}, {"fr": "L'après-midi, {{j'ai::zhay::v::I have}} {{testé::tes-TAY::v::tested}} l'eau de la {{piscine::pee-SEEN::n::pool}}, encore.", "en": "In the afternoon, I tested the pool water. Again."}, {"fr": "{{Dimanche::dee-MAHNSH::n::Sunday}}, on {{a::ah::v::has}} {{promené::prom-NAY::v::walked}} Moo dans les vignes, elle {{a::ah::v::has}} trouvé une {{flaque::flahk::n::puddle}}, évidemment.", "en": "On Sunday we walked Moo in the vines — she found a puddle, obviously."}, {"fr": "Le {{soir::swahr::n::evening}}, {{j'ai::zhay::v::I have}} {{cuisiné::kwee-zee-NAY::v::cooked}} un truc un peu {{fou::foo::adj::mad / crazy}}, et Bee {{a::ah::v::has}} {{survécu::sur-vay-KEW::v::survived}}.", "en": "In the evening I cooked something a bit mad, and Bee survived."}, {"fr": "{{Bilan::bee-LAHN::n::verdict / tally}} : un {{bon::bohn::adj::good}} week-end.", "en": "Verdict: a good weekend."}]}, {"heading": null, "type": "note", "text": "Rounds: 1 slow, 2 normal, 3 fast (errors allowed)."}]}, {"day": 13, "title": "Plans (future)", "sections": [{"heading": "Model narration", "type": "dialogue", "items": [{"fr": "Cette {{semaine::suh-MEN::n::week}}, alors… {{demain::duh-MAN::n::tomorrow}}, je {{vais::veh::v::I go}} {{tailler::tie-YAY::v::to prune}} la {{haie::eh::n::hedge}} — enfin, {{c'est::seh::v::it is}} le {{plan::plahn::n::plan}}.", "en": "This week, then… tomorrow I'm going to trim the hedge — well, that's the plan."}, {"fr": "{{Jeudi::zhuh-DEE::n::Thursday}}, on {{pense::pahns::v::think}} {{aller::ah-LAY::v::to go}} à Béziers, il y {{a::ah::v::has}} un {{marché::mar-SHAY::n::market}} {{nocturne::nok-TURN::adj::night / nocturnal}}.", "en": "On Thursday we're thinking of going to Béziers — there's a night market."}, {"fr": "Ce week-end, si le {{temps::tahn::n::weather / time}} le {{permet::pehr-MEH::v::permits}}, on {{va::vah::v::goes}} {{inviter::an-vee-TAY::v::to invite}} des voisins pour l'apéro.", "en": "This weekend, weather permitting, we're going to have neighbours over for drinks."}, {"fr": "Je {{vais::veh::v::I go}} {{préparer::pray-pah-RAY::v::to prepare}} quelque {{chose::shohz::n::thing}} de {{simple::saNpl::adj::simple}} — enfin, « {{simple::saNpl::adj::simple}} » pour moi, donc avec au moins un {{ingrédient::an-gray-dyAHN::n::ingredient}} {{japonais::zhah-poh-NEH::adj::Japanese}}.", "en": "I'll make something simple — well, \"simple\" for me, so with at least one Japanese ingredient."}, {"fr": "Et lundi ? Lundi, je {{vais::veh::v::I go}} {{m'occuper::moh-kew-PAY::v::to deal with}} de la {{piscine::pee-SEEN::n::pool}}. Comme tous les {{lundis::lan-DEE::n::Mondays}}. {{C'est::seh::v::it is}} ma {{vie::vee::n::life}} maintenant.", "en": "And Monday? Monday I'll deal with the pool. Like every Monday. This is my life now."}]}]}, {"day": 14, "title": "Consolidation + Bee interview", "sections": [{"heading": "Give Bee this question list (random order, 10 min)", "type": "pairs", "items": [{"fr": "Vous {{êtes::eht::v::are}} {{installés::an-stah-LAY::v::settled}} ici depuis quand ?", "en": "How long have you been settled here?"}, {"fr": "Pourquoi la France ?", "en": "Why France?"}, {"fr": "Tu {{as::ah::v::have}} {{fait::feh::v::does / makes}} quoi ce week-end ?", "en": "What did you do this weekend?"}, {"fr": "{{C'est::seh::v::it is}} quoi tes {{projets::proh-ZHEH::n::plans}} pour la {{semaine::suh-MEN::n::week}} ?", "en": "What are your plans for the week?"}, {"fr": "{{Parle::parl::v::speaks}}-moi de ton {{jardin::zhar-DAN::n::garden}}.", "en": "Tell me about your garden."}, {"fr": "Tu {{cuisines::kwee-ZEEN::v::cook}} quoi en ce moment ?", "en": "What are you cooking at the moment?"}, {"fr": "Ta {{belle::behl::adj::beautiful}}-{{mère::mehr::n::mother}} {{va::vah::v::goes}} bien ?", "en": "Is your mother-in-law well?"}, {"fr": "L'Angleterre te {{manque::mahnk::v::miss / lack}} ?", "en": "Do you miss England?"}, {"fr": "Elle {{a::ah::v::has}} quel {{âge::ahzh::n::age}}, Moo ?", "en": "How old is Moo?"}, {"fr": "{{C'est::seh::v::it is}} quoi le {{problème::proh-BLEHM::n::problem}} avec ta {{piscine::pee-SEEN::n::pool}} ?", "en": "What's the problem with your pool?"}]}, {"heading": null, "type": "note", "text": "Rule: 2-second maximum before you start answering. Fillers count as starting."}]}]}, {"num": 3, "title": "Become a good listener", "goal": "The diplomat's secret: keep conversations going even when you only catch 70%.", "days": [{"day": 15, "title": "Reaction noises", "sections": [{"heading": "The palette — say each 3× with feeling first", "type": "pairs", "items": [{"fr": "Ah {{bon::bohn::adj::good}} ?!", "en": "Really?!"}, {"fr": "{{C'est::seh::v::it is}} pas {{vrai::vreh::adj::true}} !", "en": "You're kidding!"}, {"fr": "Non ?!", "en": "No?!"}, {"fr": "{{Sérieux::say-RYUH::adj::serious}} ?", "en": "Seriously?"}, {"fr": "Eh bé !", "en": "Well I never! (southern)"}, {"fr": "Oh là là…", "en": "Oh dear…"}, {"fr": "Quelle galère.", "en": "What a nightmare."}, {"fr": "Mince alors.", "en": "Oh no."}, {"fr": "Le {{pauvre::POHVR::adj::poor thing}}.", "en": "Poor thing."}, {"fr": "Tant mieux !", "en": "Good! / Glad to hear it!"}, {"fr": "{{Génial::zhay-NYAHL::adj::brilliant}} !", "en": "Brilliant!"}, {"fr": "{{C'est::seh::v::it is}} une {{bonne::bun::adj::good}} {{nouvelle::noo-VEL::adj::new}}, ça.", "en": "Now that's good news."}, {"fr": "{{Dis::dee::v::say}} donc…", "en": "Well, well…"}, {"fr": "Ça {{m'étonne::may-TON::v::surprises me}} pas.", "en": "Doesn't surprise me."}, {"fr": "Comme d'habitude, quoi.", "en": "Same as usual, then."}]}, {"heading": null, "type": "note", "text": "Drill: France Bleu Hérault on; react aloud to every statement with the matching noise. 10 minutes, no skipping."}]}, {"day": 16, "title": "Follow-up questions", "sections": [{"heading": "The engine set", "type": "pairs", "items": [{"fr": "Et alors, ça {{s'est::seh::v::(reflexive 'has')}} {{passé::pah-SAY::n::the past}} comment ?", "en": "So, how did it go?"}, {"fr": "{{C'était::seh-TEH::v::it was}} quand ?", "en": "When was that?"}, {"fr": "Et lui, il {{a::ah::v::has}} {{dit::dee::v::said}} quoi ?", "en": "And what did HE say?"}, {"fr": "Et du coup, tu {{vas::vah::v::go}} {{faire::fehr::v::to do / make}} quoi ?", "en": "So what are you going to do?"}, {"fr": "Ah oui ? {{Raconte::rah-KONT::v::tell / recount}} !", "en": "Oh yes? Tell me!"}, {"fr": "Et ça {{a::ah::v::has}} {{coûté::koo-TAY::v::cost}} combien ?", "en": "And how much did that cost?"}, {"fr": "Vous {{étiez::ay-TYAY::v::were}} combien ?", "en": "How many of you were there?"}]}, {"heading": null, "type": "note", "text": "Drill: radio on — pause after each speaker, fire a follow-up aloud. Bonus with Bee: she says one sentence about her day; extract three more using only follow-ups."}]}, {"day": 17, "title": "Repair strategies", "sections": [{"heading": "Banned", "type": "pairs", "items": [{"fr": "Quoi ? / {{Répétez::ray-pay-TAY::v::repeat}} ?", "en": "(and English — both banned here)"}]}, {"heading": "Allowed", "type": "pairs", "items": [{"fr": "{{Attends::ah-TAHN::v::wait}}, {{j'ai::zhay::v::I have}} pas {{suivi::swee-VEE::v::followed}} — tu {{peux::puh::v::can}} {{reprendre::ruh-PRAHNDR::v::to go back over}} ?", "en": "Hang on, I lost you — can you go back?"}, {"fr": "{{C'est::seh::v::it is}}-à-{{dire::deer::v::to say}} ?", "en": "Meaning what, exactly?"}, {"fr": "Tu {{veux::vuh::v::want}} {{dire::deer::v::to say}} que… ?", "en": "You mean that…?"}, {"fr": "Alors si {{j'ai::zhay::v::I have}} bien {{compris::kohn-PREE::v::understood}}, …, {{c'est::seh::v::it is}} ça ?", "en": "So if I've understood right, …, is that it?"}, {"fr": "Le mot « X », ça {{veut::vuh::v::wants}} {{dire::deer::v::to say}} quoi ?", "en": "The word \"X\" — what does that mean?"}, {"fr": "{{Vas::vah::v::go}}-y mollo, je {{suis::swee::v::am}} {{anglais::ahn-GLEH::adj::English}} !", "en": "Go easy on me, I'm English! (gets a laugh, buys time)"}]}, {"heading": null, "type": "note", "text": "Drill: Bee reads a French article slightly too fast. Interrupt with repair phrases only, until you can summarise back: \"Donc en gros, …, c'est ça ?\" (So basically, …, right?)"}]}, {"day": 18, "title": "The southern accent decoder", "sections": [{"heading": null, "type": "note", "text": "Nasal endings get sung: vin ≈ \"veng\", pain ≈ \"peng\", demain ≈ \"demeng\". The silent e comes alive: une petite semaine ≈ \"uneuh peuh-titeuh seuh-maineuh\". Melody rises at phrase ends; everything sounds slightly like a question."}, {"heading": null, "type": "note", "text": "Drill: YouTube \"accent du sud\" or any Toulouse/Montpellier speaker; shadow 10 minutes — speak over them, half a second behind, copying the tune. Exaggerate shamelessly."}]}, {"day": 19, "title": "Interrupting politely", "sections": [{"heading": "Entry phrases", "type": "pairs", "items": [{"fr": "Justement…", "en": "Exactly — that's just it…"}, {"fr": "D'ailleurs…", "en": "Actually / by the way…"}, {"fr": "Ah, ça me {{fait::feh::v::does / makes}} {{penser::pahn-SAY::v::to think}}…", "en": "Ah, that reminds me…"}, {"fr": "{{Attends::ah-TAHN::v::wait}}, je te {{coupe::koop::v::cut / interrupt}}, mais…", "en": "Hang on, I'm interrupting you, but…"}, {"fr": "{{Excuse::ex-KEWZ::v::excuse}}-moi, mais là-dessus…", "en": "Sorry, but on that point…"}, {"fr": "{{Tiens::tyeN::v::here / hold on}}, en {{parlant::par-LAHN::v::speaking}} de ça…", "en": "Oh, speaking of which…"}]}, {"heading": "Example", "type": "dialogue", "items": [{"fr": "Justement ! Nous, dans le {{village::vee-LAHZH::n::village}}, {{c'est::seh::v::it is}} {{pareil::pah-RAY::adj::the same}}.", "en": "Exactly! It's the same for us in the village."}]}, {"heading": null, "type": "note", "text": "Drill: radio debate on; at every natural gap, jump in aloud: entry phrase + ONE sentence. Ten interruptions minimum."}]}, {"day": 20, "title": "Agreeing and disagreeing warmly", "sections": [{"heading": "The spectrum", "type": "pairs", "items": [{"fr": "Tout à {{fait::feh::v::does / makes}}.", "en": "Absolutely."}, {"fr": "Je {{suis::swee::v::am}} bien d'accord.", "en": "I quite agree."}, {"fr": "Exactement !", "en": "Exactly!"}, {"fr": "Mouais…", "en": "Hmm, sort of…"}, {"fr": "Oui, enfin…", "en": "Yes, well…"}, {"fr": "Ça {{dépend::day-PAHN::v::depends}}.", "en": "It depends."}, {"fr": "Je {{vois::vwah::v::see}} ce que tu {{veux::vuh::v::want}} {{dire::deer::v::to say}}, mais…", "en": "I see what you mean, but…"}, {"fr": "Oui, mais quand {{même::mehm::adj::same}}…", "en": "Yes, but even so…"}, {"fr": "Là, je ne {{suis::swee::v::am}} pas {{sûr::sewr::adj::sure}}.", "en": "I'm not sure about that."}]}, {"heading": "Argue BOTH sides, 1 minute per side", "type": "pairs", "items": [{"fr": "Le {{meilleur::meh-YUR::adj::best / better}} {{marché::mar-SHAY::n::market}} du coin, {{c'est::seh::v::it is}} X.", "en": "The best market around here is X."}, {"fr": "La {{piscine::pee-SEEN::n::pool}}, {{c'est::seh::v::it is}} mieux que la {{mer::mehr::n::sea}}. …pas de {{sable::SAHBL::n::sand}}, pas de {{méduses::may-DEWZ::n::jellyfish}} ! …oui mais {{l'entretien::lahn-truh-tyAN::n::the maintenance}}, quelle galère.", "en": "The pool is better than the sea. …no sand, no jellyfish! / …yes, but the maintenance — what a nightmare."}, {"fr": "Chocolatine ou {{pain::paN::n::bread}} au {{chocolat::shoh-koh-LAH::n::chocolate}} ?", "en": "Chocolatine or pain au chocolat? (this is chocolatine country — defending \"pain au chocolat\" is excellent practice)"}, {"fr": "Il {{fait::feh::v::does / makes}} trop {{chaud::shoh::adj::hot}} pour {{cuisiner::kwee-zee-NAY::v::to cook}} l'été.", "en": "It's too hot to cook in summer."}, {"fr": "Les {{chiens::shyeN::n::dogs}} {{sont::sohn::v::are}} plus {{fidèles::fee-DEL::adj::loyal}} que les {{chats::shah::n::cats}}.", "en": "Dogs are more loyal than cats."}]}]}, {"day": 21, "title": "Live mission (no home drill)", "sections": [{"heading": null, "type": "note", "text": "In one real conversation, land all three: a reaction noise (Ah bon ?!), a follow-up (Et alors ?), a repair (C'est-à-dire ?)."}, {"heading": "Debrief aloud on the walk home", "type": "dialogue", "items": [{"fr": "Alors, ça {{a::ah::v::has}} {{donné::doh-NAY::v::given}} quoi ?", "en": "So, how did that turn out?"}]}]}]}, {"num": 4, "title": "The apéro level", "goal": "Hold your own for a full evening.", "days": [{"day": 22, "title": "Inviting and being invited", "sections": [{"heading": "Inviting", "type": "dialogue", "items": [{"fr": "{{Dites::deet::v::say}}, ça vous {{dirait::dee-REH::v::would say / fancy}} de {{passer::pah-SAY::v::to come by / pass}} {{prendre::prahndr::v::to take / have}} l'apéro samedi ? Vers 18h30 ?", "en": "Say, how would you like to come round for drinks on Saturday? About 6:30?"}, {"fr": "Avec {{plaisir::pleh-ZEER::n::pleasure}} ! Qu'{{est::eh::v::is}}-ce qu'on {{apporte::ah-PORT::v::bring}} ?", "en": "With pleasure! What shall we bring?"}, {"fr": "Rien du tout, {{venez::vuh-NAY::v::come}} comme vous {{êtes::eht::v::are}}. {{Bon::bohn::adj::good}}, si vous {{insistez::an-see-STAY::v::insist}}… une {{bouteille::boo-TAY::n::bottle}}, et on {{sera::suh-RAH::v::will be}} {{ravis::rah-VEE::adj::delighted}}.", "en": "Nothing at all, come as you are. Well, if you insist… a bottle, and we'll be delighted."}]}, {"heading": "Arriving (as guest)", "type": "dialogue", "items": [{"fr": "Bonsoir ! {{Tenez::tuh-NAY::v::here / take}}, {{c'est::seh::v::it is}} un {{petit::puh-TEE::adj::small}} {{rosé::roh-ZAY::n::rosé wine}} du coin.", "en": "Good evening! Here — it's a little local rosé."}, {"fr": "Oh, il ne {{fallait::fah-LEH::v::was necessary}} pas ! {{Entrez::ahn-TRAY::v::come in}}, {{entrez::ahn-TRAY::v::come in}}. On {{s'installe::saN-STAHL::v::settle / sit}} sur la {{terrasse::teh-RAHSS::n::terrace}} ?", "en": "Oh, you shouldn't have! Come in, come in. Shall we sit out on the terrace?"}]}, {"heading": "Leaving", "type": "dialogue", "items": [{"fr": "{{Bon::bohn::adj::good}}, on ne {{va::vah::v::goes}} pas vous {{embêter::ahn-beh-TAY::v::to bother}} plus longtemps…", "en": "Right, we won't bother you any longer…"}, {"fr": "Mais non, vous ne nous {{embêtez::ahn-beh-TAY::v::bother}} pas !", "en": "Not at all, you're no bother!"}, {"fr": "{{C'était::seh-TEH::v::it was}} vraiment {{sympa::san-PAH::adj::nice}}. La {{prochaine::proh-SHEN::adj::next}} fois, {{c'est::seh::v::it is}} chez nous — je {{cuisine::kwee-ZEEN::n::kitchen / cooking}}, vous {{êtes::eht::v::are}} {{prévenus::pray-vuh-NEW::adj::warned}} !", "en": "That was really lovely. Next time it's at ours — I'm cooking, you've been warned!"}, {"fr": "Ah, on {{a::ah::v::has}} {{entendu::ahn-tahn-DEW::v::heard}} {{parler::par-LAY::v::to talk}} de votre {{cuisine::kwee-ZEEN::n::kitchen / cooking}}… on {{viendra::vyen-DRAH::v::will come}} avec {{curiosité::kew-ryoh-zee-TAY::n::curiosity}} !", "en": "Ah, we've heard about your cooking… we'll come with curiosity!"}]}]}, {"day": 23, "title": "Telling a short story well", "sections": [{"heading": "Structure", "type": "pairs", "items": [{"fr": "L'{{autre::ohtr::adj::other}} {{jour::zhoor::n::day}}… et là… {{résultat::ray-zewl-TAH::n::result}} : …", "en": "The other day… and then… result: …"}]}, {"heading": "Story 1 — Moo (model; swap in a true one)", "type": "dialogue", "items": [{"fr": "L'{{autre::ohtr::adj::other}} {{jour::zhoor::n::day}}, je {{promène::prom-EHN::v::walk (a dog)}} Moo dans les vignes, {{tranquille::trahn-KEEL::adj::calm / easygoing}}.", "en": "The other day, I'm walking Moo in the vines, all peaceful."}, {"fr": "Et là, elle {{voit::vwah::v::sees}} un {{lapin::lah-PAN::n::rabbit}}. Un {{LAPIN::lah-PAN::n::rabbit}}.", "en": "And then she sees a rabbit. A RABBIT."}, {"fr": "Elle {{part::par::v::takes off / leaves}} comme une {{fusée::few-ZAY::n::rocket}} — moi je {{cours::koor::v::run}} derrière en {{criant::kree-AHN::v::shouting}} son nom, en {{anglais::ahn-GLEH::adj::English}}, en {{français::frahn-SEH::adj::French}}, dans toutes les {{langues::lahng::n::languages}}.", "en": "She takes off like a rocket — me running behind, shouting her name in English, in French, in every language."}, {"fr": "{{Résultat::ray-zewl-TAH::n::result}} : le {{lapin::lah-PAN::n::rabbit}} {{a::ah::v::has}} {{disparu::dee-spah-REW::v::vanished}}, Moo {{est::eh::v::is}} {{revenue::ruh-vuh-NEW::v::came back}} {{couverte::koo-VERT::adj::covered}} de {{boue::boo::n::mud}}, très {{fière::fyehr::adj::proud}} d'elle, et moi {{j'ai::zhay::v::I have}} {{fait::feh::v::does / makes}} mon {{sport::spor::n::sport / exercise}} pour la {{semaine::suh-MEN::n::week}}.", "en": "Result: the rabbit vanished, Moo came back covered in mud, very pleased with herself, and I got my exercise for the week."}]}, {"heading": "Story 2 — the pool", "type": "dialogue", "items": [{"fr": "Cette {{année::ah-NAY::n::year}}, ma {{piscine::pee-SEEN::n::pool}} me {{fait::feh::v::does / makes}} la {{guerre::gehr::n::war}}.", "en": "This year, my pool has declared war on me."}, {"fr": "{{J'ai::zhay::v::I have}} {{fait::feh::v::does / makes}} {{analyser::ah-nah-lee-ZAY::v::to test/analyse}} l'eau, et là, le {{type::teep::n::guy / type}} me {{sort::sor::v::comes out with}} un mot que je ne {{connaissais::koh-neh-SEH::v::knew}} {{même::mehm::adj::same}} pas en {{anglais::ahn-GLEH::adj::English}}.", "en": "I had the water tested, and then the guy comes out with a word I didn't even know in English."}, {"fr": "{{Résultat::ray-zewl-TAH::n::result}} : je {{passe::pahss::v::comes by / pass}} mes {{soirées::swah-RAY::n::evenings}} avec des {{bandelettes::bahn-DLET::n::test strips}} de {{test::test::n::test}}, comme un {{savant::sah-VAHN::adj::scientist-like}} {{fou::foo::adj::mad / crazy}}.", "en": "Result: I spend my evenings with test strips, like a mad scientist."}, {"fr": "Bee {{dit::dee::v::said}} que {{j'aime::zhem::v::I like}} plus la {{piscine::pee-SEEN::n::pool}} qu'elle. Elle n'{{a::ah::v::has}} pas complètement tort.", "en": "Bee says I love the pool more than her. She's not entirely wrong."}]}, {"heading": "Story 3 — cooking gone wrong", "type": "dialogue", "items": [{"fr": "Une fois, {{j'ai::zhay::v::I have}} {{voulu::voo-LEW::v::wanted}} {{impressionner::an-pray-syoh-NAY::v::to impress}} avec un {{piment::pee-MAHN::n::chilli}} {{antillais::ahn-tee-YEH::adj::Caribbean}}. Le scotch bonnet. {{Petit::puh-TEE::adj::small}}, {{mignon::mee-NYOHN::adj::cute}}, {{innocent::ee-noh-SAHN::adj::innocent}}.", "en": "Once, I wanted to impress with a Caribbean chilli. The scotch bonnet. Small, cute, innocent."}, {"fr": "Et là, j'en {{mets::meh::v::put}} un {{entier::ahn-TYAY::adj::whole}} au lieu d'un {{demi::duh-MEE::adj::half}}.", "en": "And then I put in a whole one instead of a half."}, {"fr": "{{Résultat::ray-zewl-TAH::n::result}} : on {{a::ah::v::has}} {{mangé::mahn-ZHAY::v::ate}} le {{repas::ruh-PAH::n::meal}} avec un {{verre::vehr::n::glass}} de {{lait::leh::n::milk}} chacun, en {{silence::see-LAHNSS::n::silence}}, avec {{dignité::dee-nyee-TAY::n::dignity}}. Enfin, presque.", "en": "Result: we ate the meal with a glass of milk each, in silence, with dignity. Well, almost."}]}, {"heading": null, "type": "note", "text": "Perform each twice: once slow, once theatrical — pause before \"et là\", eye contact on \"résultat\"."}]}, {"day": 24, "title": "Humour and self-deprecation", "sections": [{"heading": "Toolkit", "type": "pairs", "items": [{"fr": "{{C'est::seh::v::it is}} n'importe quoi.", "en": "That's nonsense / ridiculous."}, {"fr": "{{J'avoue::zhah-VOO::v::I admit}}.", "en": "Fair enough / I admit it."}, {"fr": "Tu {{m'étonnes::may-TON::v::surprise me}}.", "en": "No kidding / you don't say."}, {"fr": "N'importe quoi, moi !", "en": "Honestly, what am I like! (after your own mistake)"}]}, {"heading": "Three model one-liners — then write your own three", "type": "dialogue", "items": [{"fr": "Mon {{français::frahn-SEH::adj::French}}, {{c'est::seh::v::it is}} comme ma {{piscine::pee-SEEN::n::pool}} : j'y {{travaille::trah-VYE::v::work}} tous les jours, et {{c'est::seh::v::it is}} toujours pas {{clair::klehr::adj::clear}}.", "en": "My French is like my pool: I work on it every day, and it's still not clear."}, {"fr": "Je {{cuisine::kwee-ZEEN::n::kitchen / cooking}} {{japonais::zhah-poh-NEH::adj::Japanese}}-{{antillais::ahn-tee-YEH::adj::Caribbean}}. Mes voisins {{français::frahn-SEH::adj::French}} ne {{savent::sahv::v::know}} pas s'ils {{doivent::dwahv::v::must}} {{m'inviter::maN-vee-TAY::v::invite me}} ou me {{signaler::see-nyah-LAY::v::to report}}.", "en": "I cook Japanese-Caribbean. My French neighbours don't know whether to invite me or report me."}, {"fr": "En Angleterre, je {{faisais::fuh-ZEH::v::was doing}} du {{bricolage::bree-koh-LAHZH::n::DIY}}. Ici, je {{fais::feh::v::do / make}} des {{dégâts::day-GAH::n::damage}} — mais avec un {{meilleur::meh-YUR::adj::best / better}} {{accent::ak-SAHN::n::accent}}.", "en": "In England I did DIY. Here I do damage — but with a better accent."}]}, {"heading": null, "type": "note", "text": "Delivery drill: each line 5×, working the pause before the punch. If Bee doesn't at least smile, rewrite."}]}, {"day": 25, "title": "Wine, rugby, and the village", "sections": [{"heading": "Wine (Saint-Chinian country — your appellation, use it)", "type": "dialogue", "items": [{"fr": "Il {{est::eh::v::is}} d'où, ce {{vin::van::n::wine}} ? {{C'est::seh::v::it is}} un Saint-Chinian ?", "en": "Where's this wine from? Is it a Saint-Chinian?"}, {"fr": "Moi, j'y {{connais::koh-NEH::v::know}} rien, mais je {{bois::bwah::v::drink}} avec {{enthousiasme::ahn-too-ZYAHSM::n::enthusiasm}}.", "en": "Me, I know nothing about it, but I drink with enthusiasm."}, {"fr": "Je {{commence::koh-MAHNS::v::begin}} à {{préférer::pray-fay-RAY::v::to prefer}} les {{rouges::roozh::adj::red}} d'ici aux Bordeaux. Ne le {{répétez::ray-pay-TAY::v::repeat}} pas.", "en": "I'm starting to prefer the reds from here to Bordeaux. Don't repeat that."}]}, {"heading": "Rugby", "type": "dialogue", "items": [{"fr": "Vous {{suivez::swee-VAY::v::follow}} le {{rugby::rewg-BEE::n::rugby}} ? Vous {{êtes::eht::v::are}} plutôt Béziers ou Narbonne ?", "en": "Do you follow the rugby? Are you more Béziers or Narbonne?"}, {"fr": "En Angleterre aussi on {{aime::em::v::likes}} le {{rugby::rewg-BEE::n::rugby}} — on {{a::ah::v::has}} {{juste::zhewst::adj::just / fair}} {{oublié::oo-blee-AY::v::forgotten}} comment {{gagner::gah-NYAY::v::to win}}.", "en": "We love rugby in England too — we've just forgotten how to win."}, {"fr": "{{L'ambiance::lahn-byAHNSS::n::the atmosphere}} d'un {{match::mahtch::n::match}} ici, {{c'est::seh::v::it is}} {{autre::ohtr::adj::other}} {{chose::shohz::n::thing}} que le {{foot::foot::n::football}}, non ?", "en": "The atmosphere at a match here is something else compared to football, isn't it?"}]}, {"heading": "The village", "type": "dialogue", "items": [{"fr": "Ça {{a::ah::v::has}} beaucoup {{changé::shahn-ZHAY::v::changed}}, le {{village::vee-LAHZH::n::village}}, depuis vingt ans ?", "en": "Has the village changed a lot in the last twenty years?"}, {"fr": "{{C'était::seh-TEH::v::it was}} comment, avant ?", "en": "What was it like before? (unlocks 45 minutes of free listening from anyone over 60)"}, {"fr": "Ce que {{j'aime::zhem::v::I like}} ici, {{c'est::seh::v::it is}} qu'on se {{dit::dee::v::said}} encore bonjour. Ça n'{{a::ah::v::has}} pas de {{prix::pree::n::price}}.", "en": "What I love here is that people still say hello to each other. That's priceless."}]}]}, {"day": 26, "title": "The telephone", "sections": [{"heading": "Script 1 — booking a table", "type": "dialogue", "items": [{"fr": "Bonjour, je {{voudrais::voo-DREH::v::would like}} {{réserver::ray-zehr-VAY::v::to book}} une {{table::TAHBL::n::table}} pour deux, samedi {{soir::swahr::n::evening}}, vers 20h.", "en": "Hello, I'd like to book a table for two, Saturday evening, around 8pm."}, {"fr": "À quel nom ?", "en": "In what name?"}, {"fr": "X. Je vous {{l'épelle::lay-PEL::v::spell it}} : …", "en": "X. I'll spell it for you: … (drill spelling your surname with the French alphabet)"}, {"fr": "{{C'est::seh::v::it is}} {{noté::noh-TAY::adj::noted}}. À samedi !", "en": "Got it. See you Saturday!"}, {"fr": "Merci, à samedi. {{Bonne::bun::adj::good}} {{journée::zhoor-NAY::n::day}} !", "en": "Thanks, see you Saturday. Have a good day!"}]}, {"heading": "Script 2 — calling the nursery", "type": "dialogue", "items": [{"fr": "Bonjour, je vous {{appelle::ah-PEL::v::call}} au {{sujet::sew-ZHEH::n::subject / topic}} des mûriers. Vous en {{avez::ah-VAY::v::have}} en {{stock::stok::n::stock}} en ce moment ?", "en": "Hello, I'm calling about the mulberry trees. Do you have any in stock at the moment?"}, {"fr": "Oui, il nous en {{reste::rest::v::have left / stay}} quelques-uns.", "en": "Yes, we've a few left."}, {"fr": "{{Super::soo-PEHR::adj::great}}. Ils {{font::fohn::v::make / are}} quelle {{taille::tie::v::prune}} ? Et {{c'est::seh::v::it is}} quel {{prix::pree::n::price}} ? {{Parfait::par-FEH::adj::perfect}}, je {{passe::pahss::v::comes by / pass}} samedi {{matin::mah-TAN::n::morning}}. Vous {{ouvrez::oo-VRAY::v::open}} à quelle {{heure::uhr::n::hour / time}} ?", "en": "Great. What size are they? And what's the price? Perfect, I'll come by Saturday morning. What time do you open?"}]}, {"heading": "Script 3 — ringing a neighbour", "type": "dialogue", "items": [{"fr": "Allô, Jean-Marc ? {{C'est::seh::v::it is}} Roland, le {{voisin::vwah-ZAN::n::neighbour}}. Je vous {{dérange::day-RAHNZH::v::disturb}} ?", "en": "Hello, Jean-Marc? It's Roland, your neighbour. Am I disturbing you?"}, {"fr": "Non non, {{allez::ah-LAY::v::go / come on}}-y.", "en": "No no, go ahead."}, {"fr": "{{Petite::puh-TEET::adj::small}} {{question::kes-tyOHN::n::question}} : vous {{connaissez::koh-neh-SAY::v::know}} quelqu'un pour {{tailler::tie-YAY::v::to prune}} les {{grands::grahn::adj::big}} {{arbres::AHRBR::n::trees}} ?", "en": "Quick question: do you know anyone for pruning tall trees?"}, {"fr": "Ah, {{super::soo-PEHR::adj::great}}. Vous {{pouvez::poo-VAY::v::can}} me {{passer::pah-SAY::v::to come by / pass}} son {{numéro::new-may-ROH::n::number}} ?", "en": "Ah, great. Could you give me his number?"}, {"fr": "Merci, {{c'est::seh::v::it is}} {{gentil::zhahn-TEE::adj::kind / friendly}}. Et au {{fait::feh::v::does / makes}} — apéro chez nous samedi, ça vous {{dit::dee::v::said}} ?", "en": "Thanks, that's kind. And by the way — drinks at ours on Saturday, fancy it?"}]}]}, {"day": 27, "title": "Deeper conversations", "sections": [{"heading": "Frames", "type": "pairs", "items": [{"fr": "Ce qui me {{manque::mahnk::v::miss / lack}}, {{c'est::seh::v::it is}}…", "en": "What I miss is…"}, {"fr": "Ce que {{j'adore::zhah-DOR::v::I love}} ici, {{c'est::seh::v::it is}}…", "en": "What I love here is…"}, {"fr": "{{J'ai::zhay::v::I have}} {{l'impression::lan-preh-syOHN::n::the feeling}} que…", "en": "I get the feeling that…"}, {"fr": "Franchement, je {{trouve::troov::v::find}} que…", "en": "Honestly, I find that…"}, {"fr": "Ce qui {{m'a::mah::v::has (…me)}} {{surpris::sur-PREE::v::surprised}}, {{c'est::seh::v::it is}}…", "en": "What surprised me is…"}]}, {"heading": "Model opening for the 10-minute monologue — then continue unscripted", "type": "dialogue", "items": [{"fr": "Franchement, ce qui {{a::ah::v::has}} le plus {{changé::shahn-ZHAY::v::changed}} chez moi, {{c'est::seh::v::it is}} le {{rythme::reetm::n::pace}}.", "en": "Honestly, what's changed most in me is the pace."}, {"fr": "En Angleterre, je {{faisais::fuh-ZEH::v::was doing}} tout vite, {{même::mehm::adj::same}} les {{choses::shohz::n::things}} {{agréables::ah-gray-AHBL::adj::pleasant}}.", "en": "In England I did everything fast, even the pleasant things."}, {"fr": "Ici, {{j'ai::zhay::v::I have}} {{appris::ah-PREE::v::learned}} à… comment {{dire::deer::v::to say}}… à {{perdre::pehrdr::v::to lose / waste}} du {{temps::tahn::n::weather / time}} volontairement.", "en": "Here I've learned to… how to put it… to waste time on purpose."}, {"fr": "Ce que {{j'adore::zhah-DOR::v::I love}}, {{c'est::seh::v::it is}} que {{personne::pehr-SUN::n::person / nobody}} ne {{trouve::troov::v::find}} ça {{bizarre::bee-ZAHR::adj::strange}}.", "en": "What I love is that nobody finds that strange."}, {"fr": "Ce qui me {{manque::mahnk::v::miss / lack}}, évidemment, {{c'est::seh::v::it is}} la {{famille::fah-MEEY::n::family}} — surtout pour Bee, avec sa {{mère::mehr::n::mother}} là-bas.", "en": "What I miss, obviously, is family — especially for Bee, with her mother over there."}, {"fr": "{{J'ai::zhay::v::I have}} {{l'impression::lan-preh-syOHN::n::the feeling}} que… [continue — no stopping, English banned]", "en": "I get the feeling that… [keep going]"}]}]}, {"day": 28, "title": "Live mission (no home drill)", "sections": [{"heading": null, "type": "note", "text": "Target: the neighbour you only wave at, or a stall you've never chatted with."}, {"heading": "Opening line ready", "type": "dialogue", "items": [{"fr": "Bonjour ! Ça {{fait::feh::v::does / makes}} longtemps que je me {{dis::dee::v::say}} qu'il {{faut::foh::v::is necessary}} que je {{vienne::vyen::v::come (subj.)}} vous {{voir::vwahr::v::to see}}…", "en": "Hello! I've been telling myself for ages that I must come and see you…"}]}, {"heading": null, "type": "note", "text": "Deploy one Day 23 story if an opening appears. Debrief aloud on the way home."}]}]}, {"num": null, "title": "Final stretch", "goal": "Surgery, rehearsal, debrief.", "days": [{"day": 29, "title": "Weak-point surgery", "sections": [{"heading": "Method: 5 rescue phrases for your 5 most frequent freezes", "type": "dialogue", "items": [{"fr": "{{Attendez::ah-tahn-DAY::v::wait}}, ça {{fait::feh::v::does / makes}} combien, déjà ?", "en": "Hang on, how much is that again? (numbers/prices heard fast)"}, {"fr": "Alors ça, {{c'est::seh::v::it is}} une {{bonne::bun::adj::good}} {{question::kes-tyOHN::n::question}}… {{laisse::less::v::let / leave}}-moi {{réfléchir::ray-flay-SHEER::v::to think it over}}.", "en": "Now that's a good question… let me think. (unexpected question)"}, {"fr": "Comment on {{dit::dee::v::said}}… {{c'est::seh::v::it is}} le truc pour… enfin, vous {{voyez::vwah-YAY::v::see}} ?", "en": "How do you say it… it's the thing for… well, you know? (can't find a word)"}, {"fr": "{{Vas::vah::v::go}}-y mollo, je {{suis::swee::v::am}} {{anglais::ahn-GLEH::adj::English}} !", "en": "Go easy on me, I'm English! (they speed up)"}, {"fr": "Et sinon, vous, quoi de {{neuf::nuhf::adj::new}} ?", "en": "And otherwise — you, what's new? (conversation dies)"}]}]}, {"day": 30, "title": "The full dress rehearsal (20 minutes, with Bee)", "sections": [{"heading": "Run sheet — entirely in French", "type": "dialogue", "items": [{"fr": "Oh, il ne {{fallait::fah-LEH::v::was necessary}} pas !", "en": "Oh, you shouldn't have! (arrival, 2 min: greeting ladder + bottle)"}, {"fr": "[Small talk, 4 min: weather + {{village::vee-LAHZH::n::village}} + at least one follow-up {{question::kes-tyOHN::n::question}}]", "en": "—"}, {"fr": "[The story, 3 min: one Day 23 story, full theatrical delivery]", "en": "—"}, {"fr": "[Opinions, 5 min: chocolatine ou {{pain::paN::n::bread}} au {{chocolat::shoh-koh-LAH::n::chocolate}}? / pool vs sea — disagree warmly]", "en": "—"}, {"fr": "Ce qui {{m'a::mah::v::has (…me)}} {{surpris::sur-PREE::v::surprised}} ici, {{c'est::seh::v::it is}}…", "en": "What surprised me here is… (deeper turn, 4 min, both of you)"}, {"fr": "{{Bon::bohn::adj::good}}, on ne {{va::vah::v::goes}} pas vous {{embêter::ahn-beh-TAY::v::to bother}} plus longtemps… {{C'était::seh-TEH::v::it was}} vraiment {{sympa::san-PAH::adj::nice}}. À {{refaire::ruh-FEHR::v::to do again}} !", "en": "Right, we won't keep you any longer… That was really lovely. Let's do it again! (exit, 2 min)"}]}, {"heading": null, "type": "note", "text": "Scoring: hesitation in English = −1, recovery in French = +2."}]}, {"day": 31, "title": "Debrief", "sections": [{"heading": "Record a 5-minute monologue — prompt", "type": "dialogue", "items": [{"fr": "Il y {{a::ah::v::has}} un mois, je ne {{savais::sah-VEH::v::knew}} pas {{dire::deer::v::to say}}…", "en": "A month ago, I didn't know how to say…"}, {"fr": "Maintenant, je {{peux::puh::v::can}}…", "en": "Now, I can…"}, {"fr": "Ce qui {{reste::rest::v::have left / stay}} {{difficile::dee-fee-SEEL::adj::difficult}}, {{c'est::seh::v::it is}}…", "en": "What's still difficult is…"}, {"fr": "Ce dont je {{suis::swee::v::am}} {{fier::fyehr::adj::proud}}, {{c'est::seh::v::it is}}…", "en": "What I'm proud of is…"}, {"fr": "Le mois {{prochain::proh-SHAN::adj::next}}, {{l'objectif::lob-zhek-TEEF::n::the goal}}, {{c'est::seh::v::it is}} un {{vrai::vreh::adj::true}} apéro, chez nous, en {{français::frahn-SEH::adj::French}}.", "en": "Next month, the goal is a real apéro, at our place, in French."}]}, {"heading": null, "type": "note", "text": "Then play your Day 7 recording next to today's. Notice the gap. Toast accordingly."}]}]}], "appendix": [{"fr": "On {{fait::feh::v::does / makes}} {{aller::ah-LAY::v::to go}}.", "en": "Getting by."}, {"fr": "Quoi de {{neuf::nuhf::adj::new}} ?", "en": "What's new?"}, {"fr": "Qu'{{est::eh::v::is}}-ce que vous me {{conseillez::kon-say-YAY::v::recommend}} ?", "en": "What do you recommend?"}, {"fr": "{{Bon::bohn::adj::good}}, je vous {{laisse::less::v::let / leave}} !", "en": "Right, I'll let you get on!"}, {"fr": "Du coup…", "en": "So / as a result…"}, {"fr": "Ah {{bon::bohn::adj::good}} ?!", "en": "Really?!"}, {"fr": "Et alors, {{raconte::rah-KONT::v::tell / recount}} !", "en": "So, tell me!"}, {"fr": "{{C'est::seh::v::it is}}-à-{{dire::deer::v::to say}} ?", "en": "Meaning what, exactly?"}, {"fr": "Justement…", "en": "Exactly — that's just it…"}, {"fr": "Je {{vois::vwah::v::see}} ce que tu {{veux::vuh::v::want}} {{dire::deer::v::to say}}, mais…", "en": "I see what you mean, but…"}, {"fr": "L'{{autre::ohtr::adj::other}} {{jour::zhoor::n::day}}… et là… {{résultat::ray-zewl-TAH::n::result}} : …", "en": "The other day… and then… result: …"}, {"fr": "Ça vous {{dirait::dee-REH::v::would say / fancy}} de {{passer::pah-SAY::v::to come by / pass}} {{prendre::prahndr::v::to take / have}} l'apéro ?", "en": "Fancy coming round for drinks?"}, {"fr": "{{Allez::ah-LAY::v::go / come on}}, adieu !", "en": "Right, bye! (southern)"}]}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var DATA = JSON.parse(document.getElementById('dataStore').textContent);
+  var WEEKS = DATA.weeks;
+  var APPENDIX = DATA.appendix;
+
+  var FLAT = [];
+  WEEKS.forEach(function(w, wi){
+    w.days.forEach(function(d, di){
+      FLAT.push({week: w, day: d, wi: wi, di: di});
+    });
+  });
+  var TOTAL_DAYS = FLAT.length;
+  var current = 0;
+  var showingAppendix = false;
+  var mode = 'reader'; // 'reader' | 'flashcards'
+  var fcView = 'deck';  // 'deck' | 'study'
+  var direction = 'fe'; // 'fe' = FR->EN, 'ef' = EN->FR
+  var order = 'seq';    // 'seq' | 'shuffle'
+  var studyDeck = [];
+  var studyIndex = 0;
+  var studyFlipped = false;
+
+  var cards = [];
+
+  var mainEl = document.getElementById('main');
+  var navLabel = document.getElementById('navLabel');
+  var dayCounter = document.getElementById('dayCounter');
+  var prevBtn = document.getElementById('prevBtn');
+  var nextBtn = document.getElementById('nextBtn');
+  var tagTip = document.getElementById('tagTip');
+  var ttText = tagTip.querySelector('.tt-text');
+  var ttAdd = document.getElementById('ttAdd');
+  var legendBtn = document.getElementById('legendBtn');
+  var legendPop = document.getElementById('legendPop');
+  var navOpenBtn = document.getElementById('navOpenBtn');
+  var drawer = document.getElementById('drawer');
+  var drawerBackdrop = document.getElementById('drawerBackdrop');
+  var drawerContent = document.getElementById('drawerContent');
+  var readerNav = document.getElementById('readerNav');
+  var cardsNav = document.getElementById('cardsNav');
+  var cardsBtn = document.getElementById('cardsBtn');
+  var cardsBadge = document.getElementById('cardsBadge');
+  var backToReaderBtn = document.getElementById('backToReaderBtn');
+  var phrasePill = document.getElementById('phrasePill');
+  var toastEl = document.getElementById('toast');
+
+  function esc(s){
+    return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+  }
+
+  // ---------- storage ----------
+  var storageWarned = false;
+  function warnStorageOnce(){
+    if (!storageWarned){
+      storageWarned = true;
+      console.warn('Flashcard storage isn\'t available right now — your deck will still work, but only for this session.');
+    }
+  }
+
+  // Retries a storage call a few times with backoff — smooths over the storage
+  // bridge not being fully ready in the first moments after the page loads.
+  function withRetry(fn, attemptsLeft, delayMs){
+    return fn().catch(function(err){
+      if (attemptsLeft <= 1) return Promise.reject(err);
+      return new Promise(function(resolve){ setTimeout(resolve, delayMs); }).then(function(){
+        return withRetry(fn, attemptsLeft - 1, Math.round(delayMs * 1.8));
+      });
+    });
+  }
+
+  function loadCards(){
+    if (!window.storage){ return Promise.resolve([]); }
+    return withRetry(function(){ return window.storage.get('flashcards'); }, 4, 350)
+      .then(function(r){
+        if (r && r.value){ try { return JSON.parse(r.value); } catch(e){ return []; } }
+        return [];
+      })
+      .catch(function(){ warnStorageOnce(); return []; });
+  }
+
+  var saveDebounceTimer = null;
+  function schedulePersist(){
+    clearTimeout(saveDebounceTimer);
+    saveDebounceTimer = setTimeout(persistCardsNow, 350);
+  }
+  function persistCardsNow(){
+    if (!window.storage) return;
+    var snapshot = JSON.stringify(cards);
+    withRetry(function(){ return window.storage.set('flashcards', snapshot); }, 4, 350)
+      .then(function(result){ if (!result){ warnStorageOnce(); } })
+      .catch(function(){ warnStorageOnce(); });
+  }
+
+  function updateBadge(){
+    if (cards.length > 0){
+      cardsBadge.hidden = false;
+      cardsBadge.textContent = cards.length > 99 ? '99+' : String(cards.length);
+    } else {
+      cardsBadge.hidden = true;
+    }
+  }
+
+  // ---------- toast ----------
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 1800);
+  }
+
+  function makeId(prefix){
+    return prefix + '-' + Date.now() + '-' + Math.random().toString(36).slice(2,7);
+  }
+
+  function addWordCard(span){
+    var fr = span.textContent;
+    var ph = span.getAttribute('data-ph');
+    var en = span.getAttribute('data-en');
+    var pos = span.getAttribute('data-pos');
+    var exists = cards.some(function(c){ return c.type === 'word' && c.fr.toLowerCase() === fr.toLowerCase(); });
+    if (exists){ toast('Already in your deck: ' + fr); return; }
+    cards.push({ id: makeId('w'), type:'word', fr: fr, en: en, ph: ph, pos: pos, added: Date.now() });
+    schedulePersist();
+    updateBadge();
+    toast('Added to flashcards: ' + fr);
+  }
+
+  function addPhraseCard(text, contextEn){
+    text = text.trim();
+    if (!text) return;
+    var exists = cards.some(function(c){ return c.type === 'phrase' && c.fr === text; });
+    if (exists){ toast('Already in your deck'); return; }
+    cards.push({ id: makeId('p'), type:'phrase', fr: text, en: contextEn || '', ph:null, pos:null, added: Date.now() });
+    schedulePersist();
+    updateBadge();
+    toast('Added phrase to flashcards');
+  }
+
+  function deleteCard(id){
+    cards = cards.filter(function(c){ return c.id !== id; });
+    schedulePersist();
+    updateBadge();
+    renderFlashDeck();
+  }
+
+  // ---------- fr parsing with pos + gloss ----------
+  function parseFr(text){
+    var escaped = esc(text);
+    return escaped.replace(/\{\{([^:}]+)::([^:}]+)::([^:}]+)::([^}]+)\}\}/g, function(_, word, phon, pos, gloss){
+      return '<span class="hw pos-' + pos + '" tabindex="0" data-ph="' + esc(phon) + '" data-pos="' + esc(pos) + '" data-en="' + esc(gloss) + '">' + word + '</span>';
+    });
+  }
+
+  function renderSection(s){
+    var html = '';
+    if (s.type === 'note'){
+      html += '<div class="note-block"><p>' + esc(s.text) + '</p></div>';
+      return html;
+    }
+    html += '<section class="block">';
+    if (s.heading){ html += '<h4>' + esc(s.heading) + '</h4>'; }
+    s.items.forEach(function(it){
+      var cls = 'line-item' + (s.type === 'dialogue' ? ' dialogue-item' : '') + (it.label ? ' has-label' : '');
+      html += '<div class="' + cls + '">';
+      if (it.label){ html += '<div class="line-label">' + esc(it.label) + '</div>'; }
+      html += '<div class="fr-line">' + parseFr(it.fr) + '</div>';
+      if (it.en && it.en !== '—'){ html += '<div class="en-line">' + esc(it.en) + '</div>'; }
+      html += '</div>';
+    });
+    html += '</section>';
+    return html;
+  }
+
+  function renderDay(entry){
+    var w = entry.week, d = entry.day;
+    var html = '<div class="day-head">';
+    html += '<div class="day-eyebrow">' + (w.num ? ('Week ' + w.num) : 'Final stretch') + ' · Day ' + d.day + ' of 31</div>';
+    html += '<h2 class="day-title">' + esc(d.title) + '</h2>';
+    if (entry.di === 0){
+      html += '<div class="week-goal">' + esc(w.goal) + '</div>';
+    }
+    html += '</div>';
+    d.sections.forEach(function(s){ html += renderSection(s); });
+
+    html += '<div class="footnav">';
+    html += '<button id="fnPrev"' + (current === 0 ? ' disabled' : '') + '>← Previous day</button>';
+    if (current === TOTAL_DAYS - 1){
+      html += '<button id="fnAppendix" class="primary">Fridge phrases →</button>';
+    } else {
+      html += '<button id="fnNext" class="primary">Next day →</button>';
+    }
+    html += '</div>';
+    return html;
+  }
+
+  function renderAppendix(){
+    var html = '<div class="day-head">';
+    html += '<div class="day-eyebrow">Appendix</div>';
+    html += '<h2 class="day-title">Fridge phrases</h2>';
+    html += '<div class="week-goal">The phrases worth pinning to the fridge.</div>';
+    html += '</div>';
+    html += '<section class="block">';
+    APPENDIX.forEach(function(it){
+      html += '<div class="line-item">';
+      html += '<div class="fr-line">' + parseFr(it.fr) + '</div>';
+      html += '<div class="en-line">' + esc(it.en) + '</div>';
+      html += '</div>';
+    });
+    html += '</section>';
+    html += '<div class="footnav"><button id="fnPrev">← Back to Day 31</button></div>';
+    return html;
+  }
+
+  function renderReader(){
+    if (showingAppendix){
+      mainEl.innerHTML = renderAppendix();
+      navLabel.textContent = 'Appendix';
+      dayCounter.textContent = 'Fridge phrases';
+      prevBtn.disabled = false;
+      nextBtn.disabled = true;
+    } else {
+      var entry = FLAT[current];
+      mainEl.innerHTML = renderDay(entry);
+      navLabel.textContent = entry.day.day;
+      dayCounter.textContent = (entry.week.num ? ('Week ' + entry.week.num) : 'Final stretch') + ' · ' + entry.day.title;
+      prevBtn.disabled = (current === 0);
+      nextBtn.disabled = false;
+    }
+    attachFootNav();
+    buildDrawerContent();
+  }
+
+  function attachFootNav(){
+    var p = document.getElementById('fnPrev');
+    var n = document.getElementById('fnNext');
+    var a = document.getElementById('fnAppendix');
+    if (p) p.addEventListener('click', goPrev);
+    if (n) n.addEventListener('click', goNext);
+    if (a) a.addEventListener('click', function(){ showingAppendix = true; render(); });
+  }
+
+  function goPrev(){
+    if (showingAppendix){ showingAppendix = false; render(); return; }
+    if (current > 0){ current--; render(); }
+  }
+  function goNext(){
+    if (showingAppendix) return;
+    if (current < TOTAL_DAYS - 1){ current++; render(); }
+    else { showingAppendix = true; render(); }
+  }
+
+  // ---------- flashcards views ----------
+  function typeLabel(c){
+    if (c.type === 'word') return (c.pos === 'v' ? 'verb' : c.pos === 'adj' ? 'adjective' : c.pos === 'n' ? 'noun' : 'word');
+    return 'phrase';
+  }
+
+  function renderFlashDeck(){
+    fcView = 'deck';
+    var html = '<div class="fc-head"><h2 class="day-title" style="font-size:1.35rem;">Flashcards</h2></div>';
+    html += '<div class="fc-controls">';
+    html += '<div class="seg"><button data-dir="fe" class="' + (direction==='fe'?'active':'') + '">FR → EN</button><button data-dir="ef" class="' + (direction==='ef'?'active':'') + '">EN → FR</button></div>';
+    html += '<div class="seg"><button data-ord="seq" class="' + (order==='seq'?'active':'') + '">In order</button><button data-ord="shuffle" class="' + (order==='shuffle'?'active':'') + '">Shuffled</button></div>';
+    html += '</div>';
+    html += '<button class="studybtn" id="studyBtn"' + (cards.length===0 ? ' disabled' : '') + '>Study ' + cards.length + ' card' + (cards.length===1?'':'s') + '</button>';
+
+    if (cards.length === 0){
+      html += '<div class="fc-empty">Long‑press any underlined word — or select a phrase — to start your deck.</div>';
+    } else {
+      cards.slice().reverse().forEach(function(c){
+        html += '<div class="fc-row">';
+        html += '<div><div class="fr">' + esc(c.fr) + '</div><div class="en">' + esc(c.en || '') + '</div><div class="type-tag">' + typeLabel(c) + '</div></div>';
+        html += '<button class="fc-del" data-id="' + esc(c.id) + '" aria-label="Delete card">×</button>';
+        html += '</div>';
+      });
+    }
+    mainEl.innerHTML = html;
+
+    Array.prototype.forEach.call(mainEl.querySelectorAll('[data-dir]'), function(btn){
+      btn.addEventListener('click', function(){ direction = btn.getAttribute('data-dir'); renderFlashDeck(); });
+    });
+    Array.prototype.forEach.call(mainEl.querySelectorAll('[data-ord]'), function(btn){
+      btn.addEventListener('click', function(){ order = btn.getAttribute('data-ord'); renderFlashDeck(); });
+    });
+    Array.prototype.forEach.call(mainEl.querySelectorAll('.fc-del'), function(btn){
+      btn.addEventListener('click', function(){ deleteCard(btn.getAttribute('data-id')); });
+    });
+    var sb = document.getElementById('studyBtn');
+    if (sb) sb.addEventListener('click', startStudy);
+  }
+
+  function shuffle(arr){
+    var a = arr.slice();
+    for (var i = a.length - 1; i > 0; i--){
+      var j = Math.floor(Math.random() * (i + 1));
+      var tmp = a[i]; a[i] = a[j]; a[j] = tmp;
+    }
+    return a;
+  }
+
+  function startStudy(){
+    if (cards.length === 0) return;
+    studyDeck = order === 'shuffle' ? shuffle(cards) : cards.slice();
+    studyIndex = 0;
+    studyFlipped = false;
+    fcView = 'study';
+    renderStudy();
+  }
+
+  function renderStudy(){
+    if (studyIndex >= studyDeck.length){
+      var doneHtml = '<div class="study-wrap">';
+      doneHtml += '<div class="study-card" style="cursor:default;"><div class="sc-main">Session complete 🎉</div><div class="sc-hint">' + studyDeck.length + ' card' + (studyDeck.length===1?'':'s') + ' reviewed.</div></div>';
+      doneHtml += '<div class="study-end"><button id="studyAgain">Study again</button><button id="studyBack" class="primary" style="background:var(--wine);color:var(--wine-ink);">Back to deck</button></div>';
+      doneHtml += '</div>';
+      mainEl.innerHTML = doneHtml;
+      document.getElementById('studyAgain').addEventListener('click', startStudy);
+      document.getElementById('studyBack').addEventListener('click', renderFlashDeck);
+      return;
+    }
+    var c = studyDeck[studyIndex];
+    var frFront = direction === 'fe';
+    var showFr = frFront ? !studyFlipped : studyFlipped;
+    var html = '<div class="study-wrap">';
+    html += '<div class="study-progress">Card ' + (studyIndex+1) + ' of ' + studyDeck.length + ' · ' + (frFront?'French → English':'English → French') + (order==='shuffle' ? ' · shuffled' : '') + '</div>';
+    html += '<div class="study-card" id="studyCard">';
+    html += '<div class="sc-lang">' + (showFr ? 'Français' : 'English') + '</div>';
+    html += '<div class="sc-main">' + esc(showFr ? c.fr : (c.en || '—')) + '</div>';
+    if (showFr && c.ph){ html += '<div class="sc-ph">' + esc(c.ph) + '</div>'; }
+    html += '<div class="sc-hint">' + (studyFlipped ? 'Tap to flip back' : 'Tap to reveal') + '</div>';
+    html += '</div>';
+    html += '<div class="study-nav">';
+    html += '<button id="stPrev"' + (studyIndex===0?' disabled':'') + '>← Prev</button>';
+    html += '<button id="stNext" class="primary">' + (studyIndex === studyDeck.length-1 ? 'Finish' : 'Next →') + '</button>';
+    html += '</div>';
+    html += '</div>';
+    mainEl.innerHTML = html;
+    document.getElementById('studyCard').addEventListener('click', function(){
+      studyFlipped = !studyFlipped; renderStudy();
+    });
+    document.getElementById('stNext').addEventListener('click', function(e){
+      e.stopPropagation(); studyIndex++; studyFlipped = false; renderStudy();
+    });
+    document.getElementById('stPrev').addEventListener('click', function(e){
+      e.stopPropagation(); if (studyIndex>0){ studyIndex--; studyFlipped = false; renderStudy(); }
+    });
+  }
+
+  function enterFlashcards(){
+    mode = 'flashcards';
+    readerNav.style.display = 'none';
+    cardsNav.style.display = 'flex';
+    renderFlashDeck();
+  }
+  function exitFlashcards(){
+    mode = 'reader';
+    readerNav.style.display = 'flex';
+    cardsNav.style.display = 'none';
+    render();
+  }
+
+  cardsBtn.addEventListener('click', enterFlashcards);
+  backToReaderBtn.addEventListener('click', exitFlashcards);
+
+  // ---------- master render ----------
+  function render(){
+    hideTip();
+    if (mode === 'flashcards'){ return; }
+    renderReader();
+    window.scrollTo(0, 0);
+  }
+
+  prevBtn.addEventListener('click', goPrev);
+  nextBtn.addEventListener('click', goNext);
+
+  // ---------- drawer / day picker ----------
+  function buildDrawerContent(){
+    var html = '';
+    WEEKS.forEach(function(w, wi){
+      html += '<div class="week-block">';
+      html += '<h3>' + (w.num ? ('Week ' + w.num + ' — ' + esc(w.title)) : esc(w.title)) + '</h3>';
+      html += '<div class="wgoal">' + esc(w.goal) + '</div>';
+      html += '<div class="daygrid">';
+      w.days.forEach(function(d, di){
+        var isActive = (!showingAppendix && FLAT[current].wi === wi && FLAT[current].di === di);
+        html += '<button class="daybtn' + (isActive ? ' active' : '') + '" data-wi="' + wi + '" data-di="' + di + '">' + d.day + '</button>';
+      });
+      html += '</div></div>';
+    });
+    html += '<button class="appendix-btn" id="drawerAppendix">→ Fridge phrases appendix</button>';
+    drawerContent.innerHTML = html;
+    Array.prototype.forEach.call(drawerContent.querySelectorAll('.daybtn'), function(btn){
+      btn.addEventListener('click', function(){
+        var wi = parseInt(btn.getAttribute('data-wi'), 10);
+        var di = parseInt(btn.getAttribute('data-di'), 10);
+        var idx = FLAT.findIndex(function(f){ return f.wi === wi && f.di === di; });
+        if (idx >= 0){ current = idx; showingAppendix = false; closeDrawer(); render(); }
+      });
+    });
+    var da = document.getElementById('drawerAppendix');
+    if (da) da.addEventListener('click', function(){ showingAppendix = true; closeDrawer(); render(); });
+  }
+
+  function openDrawer(){ drawer.classList.add('open'); drawerBackdrop.classList.add('open'); }
+  function closeDrawer(){ drawer.classList.remove('open'); drawerBackdrop.classList.remove('open'); }
+  navOpenBtn.addEventListener('click', openDrawer);
+  drawerBackdrop.addEventListener('click', closeDrawer);
+
+  // ---------- tooltip ----------
+  var hoverCapable = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+  var activeSpan = null;
+
+  function showTip(span){
+    activeSpan = span;
+    Array.prototype.forEach.call(document.querySelectorAll('.hw.tt-active'), function(s){ s.classList.remove('tt-active'); });
+    span.classList.add('tt-active');
+    ttText.textContent = span.getAttribute('data-ph');
+    tagTip.classList.add('show');
+    var r = span.getBoundingClientRect();
+    var tw = tagTip.offsetWidth, th = tagTip.offsetHeight;
+    var left = r.left + r.width/2 - tw/2;
+    left = Math.max(8, Math.min(left, window.innerWidth - tw - 8));
+    var top = r.top - th - 10;
+    if (top < 8) top = r.bottom + 10;
+    tagTip.style.left = left + 'px';
+    tagTip.style.top = top + 'px';
+  }
+  function hideTip(){
+    tagTip.classList.remove('show');
+    if (activeSpan){ activeSpan.classList.remove('tt-active'); activeSpan = null; }
+  }
+
+  ttAdd.addEventListener('click', function(e){
+    e.stopPropagation();
+    if (activeSpan){
+      addWordCard(activeSpan);
+      hideTip();
+    }
+  });
+
+  document.addEventListener('mouseover', function(e){
+    if (!hoverCapable) return;
+    var t = e.target.closest && e.target.closest('.hw');
+    if (t) showTip(t);
+  });
+  document.addEventListener('mouseout', function(e){
+    if (!hoverCapable) return;
+    var t = e.target.closest && e.target.closest('.hw');
+    if (t) hideTip();
+  });
+  document.addEventListener('focusin', function(e){
+    var t = e.target.closest && e.target.closest('.hw');
+    if (t) showTip(t);
+  });
+  document.addEventListener('focusout', function(e){
+    var t = e.target.closest && e.target.closest('.hw');
+    if (t) hideTip();
+  });
+
+  // ---------- long-press to add word + tap toggle (pointer events, unify mouse/touch) ----------
+  var pressTimer = null, pressSpan = null, longPressFired = false, startX = 0, startY = 0;
+  var LONG_PRESS_MS = 550, MOVE_TOLERANCE = 10;
+
+  document.addEventListener('pointerdown', function(e){
+    var t = e.target.closest && e.target.closest('.hw');
+    if (!t){ return; }
+    pressSpan = t; longPressFired = false;
+    startX = e.clientX; startY = e.clientY;
+    clearTimeout(pressTimer);
+    pressTimer = setTimeout(function(){
+      longPressFired = true;
+      addWordCard(t);
+      t.classList.add('added-flash');
+      setTimeout(function(){ t.classList.remove('added-flash'); }, 400);
+    }, LONG_PRESS_MS);
+  });
+  document.addEventListener('pointermove', function(e){
+    if (pressSpan && !longPressFired){
+      if (Math.abs(e.clientX - startX) > MOVE_TOLERANCE || Math.abs(e.clientY - startY) > MOVE_TOLERANCE){
+        clearTimeout(pressTimer); pressSpan = null;
+      }
+    }
+  });
+  document.addEventListener('pointerup', function(e){
+    clearTimeout(pressTimer);
+    var t = pressSpan;
+    pressSpan = null;
+    if (t && !longPressFired && !hoverCapable){
+      if (activeSpan === t){ hideTip(); } else { showTip(t); }
+    }
+    longPressFired = false;
+    setTimeout(checkSelection, 30);
+  });
+  document.addEventListener('pointercancel', function(){
+    clearTimeout(pressTimer); pressSpan = null; longPressFired = false;
+  });
+
+  // ---------- phrase selection ----------
+  var pendingSelection = null;
+
+  function hidePhrasePill(){
+    phrasePill.classList.remove('show');
+    pendingSelection = null;
+  }
+  function showPhrasePill(rect){
+    phrasePill.classList.add('show');
+    var pw = phrasePill.offsetWidth, ph = phrasePill.offsetHeight;
+    var left = rect.left + rect.width/2 - pw/2;
+    left = Math.max(8, Math.min(left, window.innerWidth - pw - 8));
+    var top = rect.top - ph - 10;
+    if (top < 8) top = rect.bottom + 10;
+    phrasePill.style.left = left + 'px';
+    phrasePill.style.top = top + 'px';
+  }
+
+  // Character offset of a (node, offset) point relative to the start of `root`'s text content
+  function caretOffsetWithin(root, node, offset){
+    var range = document.createRange();
+    range.selectNodeContents(root);
+    try { range.setEnd(node, offset); } catch(e){ return root.textContent.length; }
+    return range.toString().length;
+  }
+
+  // Split text into clause-ish chunks on sentence punctuation, keeping character bounds
+  function splitWithBounds(text){
+    var re = /[^.!?…]+[.!?…]*/g, m, out = [];
+    while ((m = re.exec(text))){
+      if (m[0].trim().length > 0){ out.push({ text: m[0].trim(), start: m.index, end: m.index + m[0].length }); }
+    }
+    if (out.length === 0){ out.push({ text: text, start: 0, end: text.length }); }
+    return out;
+  }
+  function splitPlain(text){
+    return splitWithBounds(text).map(function(p){ return p.text; });
+  }
+  function segmentIndexAt(bounds, pos){
+    for (var i = 0; i < bounds.length; i++){
+      if (pos >= bounds[i].start && pos < bounds[i].end) return i;
+    }
+    return bounds.length - 1;
+  }
+
+  // Narrow the English translation down to just the clause(s) the selected French falls within,
+  // rather than handing back the whole line — falls back to the full line if clause counts don't line up.
+  function contextForSelection(frLineEl, enEl, range, selectedText){
+    var frPlain = frLineEl.textContent;
+    var enPlain = enEl ? enEl.textContent : '';
+    if (!enPlain) return '';
+    var frBounds = splitWithBounds(frPlain);
+    var enSegs = splitPlain(enPlain);
+    if (frBounds.length <= 1 || enSegs.length !== frBounds.length){
+      return enPlain; // single-clause line, or fr/en don't align 1:1 — safest fallback
+    }
+    var startOffset = caretOffsetWithin(frLineEl, range.startContainer, range.startOffset);
+    var endOffset = Math.max(startOffset, startOffset + selectedText.length - 1);
+    var startIdx = segmentIndexAt(frBounds, startOffset);
+    var endIdx = segmentIndexAt(frBounds, endOffset);
+    return enSegs.slice(startIdx, endIdx + 1).join(' ');
+  }
+
+  function checkSelection(){
+    if (mode !== 'reader') return;
+    var sel = window.getSelection();
+    if (!sel || sel.isCollapsed || sel.rangeCount === 0){ hidePhrasePill(); return; }
+    var text = sel.toString().trim();
+    if (!text || text.length < 2){ hidePhrasePill(); return; }
+    var anchorNode = sel.anchorNode;
+    var container = anchorNode && anchorNode.nodeType === 3 ? anchorNode.parentElement : anchorNode;
+    var lineEl = container && container.closest && container.closest('.line-item');
+    if (!lineEl){ hidePhrasePill(); return; }
+    var frLineEl = lineEl.querySelector('.fr-line');
+    var enEl = lineEl.querySelector('.en-line');
+    var range = sel.getRangeAt(0);
+    var contextEn = frLineEl ? contextForSelection(frLineEl, enEl, range, text) : (enEl ? enEl.textContent : '');
+    pendingSelection = { text: text, contextEn: contextEn };
+    showPhrasePill(range.getBoundingClientRect());
+  }
+  phrasePill.addEventListener('pointerdown', function(e){ e.stopPropagation(); });
+  phrasePill.addEventListener('click', function(e){
+    e.stopPropagation();
+    if (pendingSelection){
+      addPhraseCard(pendingSelection.text, pendingSelection.contextEn);
+      window.getSelection().removeAllRanges();
+    }
+    hidePhrasePill();
+  });
+
+  // ---------- global click: close tip / legend / phrase pill when tapping elsewhere ----------
+  document.addEventListener('click', function(e){
+    var onHw = e.target.closest && e.target.closest('.hw');
+    var onTip = e.target.closest && e.target.closest('.tag-tip');
+    var onPill = e.target.closest && e.target.closest('.phrase-pill');
+    var onLegendBtn = e.target.closest && e.target.closest('.legend-btn');
+    var onLegendPop = e.target.closest && e.target.closest('.legend-pop');
+    if (onHw && hoverCapable) return;
+    if (!onTip && !onHw){ /* leave tip state to pointerup logic above */ }
+    if (!onLegendBtn && !onLegendPop){ legendPop.classList.remove('show'); }
+    if (!onPill){ hidePhrasePill(); }
+  });
+
+  legendBtn.addEventListener('click', function(e){
+    e.stopPropagation();
+    legendPop.classList.toggle('show');
+  });
+  legendPop.addEventListener('click', function(e){ e.stopPropagation(); });
+
+  window.addEventListener('scroll', function(){ hideTip(); hidePhrasePill(); }, {passive:true});
+  window.addEventListener('resize', function(){ hideTip(); hidePhrasePill(); });
+
+  // ---------- boot ----------
+  loadCards().then(function(c){
+    cards = c;
+    updateBadge();
+  });
+  render();
+})();
+
+</script>
+</body>
+</html>
